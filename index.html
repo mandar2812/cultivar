@@ -144,7 +144,6 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-
     <span class="histo-close" id="histoCloseBtn">&times;</span>
   </div>
   <div id="histoChart"></div>
-  <div id="stateAvgLine" style="display:none;font-size:12px;color:#4a5568;margin-top:4px;"></div>
   <div class="histo-legend">
     <div class="histo-legend-item" data-series="pred"><span class="histo-legend-swatch histo-bar-pred"></span> Predicted</div>
     <div class="histo-legend-item" data-series="usda"><span class="histo-legend-swatch histo-bar-usda"></span> Historical (USDA)</div>
@@ -250,7 +249,6 @@ let currentCountyFips = null;
 let countiesJson = null;
 let usdaYields = {};
 let usdaYieldsRaw = {};
-let usdaStateRaw = {};
 let fipsCountyMap = {};
 let highlightedSeries = null; // null = both, 'pred', 'usda'
 
@@ -266,13 +264,6 @@ async function loadUsdaYields() {
     usdaYields = cropUsdaYields(usdaYieldsRaw);
   } catch (e) {
     console.error('Failed to load USDA yields:', e);
-  }
-  try {
-    const resp = await fetch('predictions/usda_state_yields.json?t=' + Date.now());
-    usdaStateRaw = await resp.json();
-  } catch (e) {
-    // Optional file: current-year state averages are not published yet.
-    usdaStateRaw = {};
   }
 }
 
@@ -321,7 +312,6 @@ function openHistogram(state, fips) {
   histoStateSel.value = state;
   populateYearSelect(state);
   histoPanel.style.display = 'block';
-  updateStateAvg();
   renderHistogram(state, histoYearSel.value);
   renderCountyTimeSeries(state, fips);
 }
@@ -730,47 +720,11 @@ function updateScenarioAvailability() {
   sel.title = n <= 1 ? 'Only one weather scenario in this run' : '';
 }
 
-// Predicted state average against the official USDA state average for the
-// run year (county-level USDA data for the current year arrives in January).
-function updateStateAvg() {
-  const el = document.getElementById('stateAvgLine');
-  const state = histoStateSel.value;
-  if (!state || !lastPredictions) { el.style.display = 'none'; return; }
-  const runYear = parseInt(String(lastPredictions.run_date || ''), 10);
-  const stateSeries = usdaStateRaw[currentCrop()] || {};
-  const usdaNow = (stateSeries[state] || {})[String(runYear)];
-  const predVals = getPredictedYields(state);
-  if (predVals.length === 0 && usdaNow == null) { el.style.display = 'none'; return; }
-  const predMean = predVals.length
-    ? predVals.reduce((a, b) => a + b, 0) / predVals.length
-    : null;
-  const scenario = document.getElementById('scenarioSelect').value;
-  const modelTag = selectedModel() === 'ml'
-    ? `ML (${estimatorName()})`
-    : 'simulation';
-  el.style.display = 'block';
-  if (predMean == null) {
-    el.textContent = `State average ${runYear}: USDA ${usdaNow.toFixed(1)} bu/ac`;
-    return;
-  }
-  if (usdaNow == null) {
-    el.textContent = `State average: predicted ${predMean.toFixed(1)} bu/ac ` +
-      `(${scenario} · ${modelTag}); USDA ${runYear} state average not published yet.`;
-    return;
-  }
-  const diff = predMean - usdaNow;
-  const sign = diff >= 0 ? '+' : '−';
-  el.textContent = `State average ${runYear}: predicted ${predMean.toFixed(1)} vs USDA ` +
-    `${usdaNow.toFixed(1)} bu/ac (${sign}${Math.abs(diff).toFixed(1)}) — ` +
-    `${scenario} · ${modelTag}`;
-}
-
 function refreshAfterSelectionChange() {
   rebuildYieldData();
   updateMap();
   refreshStatus();
   updateLegend();
-  updateStateAvg();
   if (histoPanel.style.display === 'block') {
     renderHistogram(histoStateSel.value, histoYearSel.value);
     renderCountyTimeSeries(histoStateSel.value, currentCountyFips);
@@ -810,7 +764,6 @@ async function loadPredictions() {
     }
     if (states.length > 0) histoStateSel.value = states[0];
     populateYearSelect(histoStateSel.value);
-    updateStateAvg();
     if (histoPanel.style.display === 'block') {
       renderHistogram(histoStateSel.value, histoYearSel.value);
       renderCountyTimeSeries(histoStateSel.value, currentCountyFips);
@@ -857,7 +810,6 @@ document.querySelectorAll('.histo-legend-item').forEach(el => {
 
 histoStateSel.addEventListener('change', () => {
   populateYearSelect(histoStateSel.value);
-  updateStateAvg();
   renderHistogram(histoStateSel.value, histoYearSel.value);
   renderCountyTimeSeries(histoStateSel.value, currentCountyFips);
 });
