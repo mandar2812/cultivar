@@ -1,0 +1,5987 @@
+{
+  "crop": "corn",
+  "data_through_julian": 244,
+  "metadata": {
+    "model_commit": "current",
+    "n_planting_scenarios": 5,
+    "planting_quantiles": [
+      0.16666666666666666,
+      0.3333333333333333,
+      0.5,
+      0.6666666666666666,
+      0.8333333333333334
+    ],
+    "planting_weights": [
+      0.11111111111111109,
+      0.2222222222222222,
+      0.3333333333333333,
+      0.22222222222222224,
+      0.11111111111111109
+    ],
+    "scenarios": [
+      "normal",
+      "dry",
+      "hot",
+      "wet"
+    ],
+    "states": [
+      "wisconsin",
+      "illinois",
+      "minnesota",
+      "indiana",
+      "missouri"
+    ],
+    "yield_estimator": "ridge_all"
+  },
+  "run_date": "2026-09-01",
+  "scenarios": {
+    "dry": {
+      "illinois": {
+        "17001": {
+          "acres": 0,
+          "yield_bu_ac": 186.7,
+          "yield_ml_bu_ac": 180.5
+        },
+        "17005": {
+          "acres": 0,
+          "yield_bu_ac": 190.6,
+          "yield_ml_bu_ac": 183.2
+        },
+        "17007": {
+          "acres": 0,
+          "yield_bu_ac": 185.8,
+          "yield_ml_bu_ac": 184.8
+        },
+        "17011": {
+          "acres": 0,
+          "yield_bu_ac": 194.0,
+          "yield_ml_bu_ac": 193.5
+        },
+        "17013": {
+          "acres": 0,
+          "yield_bu_ac": 183.8,
+          "yield_ml_bu_ac": 175.9
+        },
+        "17015": {
+          "acres": 0,
+          "yield_bu_ac": 190.1,
+          "yield_ml_bu_ac": 187.1
+        },
+        "17023": {
+          "acres": 0,
+          "yield_bu_ac": 189.0,
+          "yield_ml_bu_ac": 177.1
+        },
+        "17025": {
+          "acres": 0,
+          "yield_bu_ac": 184.8,
+          "yield_ml_bu_ac": 181.9
+        },
+        "17029": {
+          "acres": 0,
+          "yield_bu_ac": 191.0,
+          "yield_ml_bu_ac": 198.6
+        },
+        "17033": {
+          "acres": 0,
+          "yield_bu_ac": 185.5,
+          "yield_ml_bu_ac": 173.5
+        },
+        "17037": {
+          "acres": 0,
+          "yield_bu_ac": 192.0,
+          "yield_ml_bu_ac": 197.2
+        },
+        "17041": {
+          "acres": 0,
+          "yield_bu_ac": 192.4,
+          "yield_ml_bu_ac": 196.9
+        },
+        "17049": {
+          "acres": 0,
+          "yield_bu_ac": 188.7,
+          "yield_ml_bu_ac": 182.4
+        },
+        "17055": {
+          "acres": 0,
+          "yield_bu_ac": 182.0,
+          "yield_ml_bu_ac": 176.2
+        },
+        "17057": {
+          "acres": 0,
+          "yield_bu_ac": 188.9,
+          "yield_ml_bu_ac": 179.5
+        },
+        "17061": {
+          "acres": 0,
+          "yield_bu_ac": 185.2,
+          "yield_ml_bu_ac": 198.5
+        },
+        "17071": {
+          "acres": 0,
+          "yield_bu_ac": 193.6,
+          "yield_ml_bu_ac": 191.0
+        },
+        "17077": {
+          "acres": 0,
+          "yield_bu_ac": 178.5,
+          "yield_ml_bu_ac": 168.9
+        },
+        "17079": {
+          "acres": 0,
+          "yield_bu_ac": 188.3,
+          "yield_ml_bu_ac": 176.9
+        },
+        "17081": {
+          "acres": 0,
+          "yield_bu_ac": 180.2,
+          "yield_ml_bu_ac": 174.7
+        },
+        "17085": {
+          "acres": 0,
+          "yield_bu_ac": 182.9,
+          "yield_ml_bu_ac": 187.9
+        },
+        "17087": {
+          "acres": 0,
+          "yield_bu_ac": 185.6,
+          "yield_ml_bu_ac": 173.9
+        },
+        "17095": {
+          "acres": 0,
+          "yield_bu_ac": 190.5,
+          "yield_ml_bu_ac": 183.5
+        },
+        "17097": {
+          "acres": 0,
+          "yield_bu_ac": 180.7,
+          "yield_ml_bu_ac": 188.0
+        },
+        "17099": {
+          "acres": 0,
+          "yield_bu_ac": 194.5,
+          "yield_ml_bu_ac": 194.9
+        },
+        "17101": {
+          "acres": 0,
+          "yield_bu_ac": 187.2,
+          "yield_ml_bu_ac": 174.9
+        },
+        "17103": {
+          "acres": 0,
+          "yield_bu_ac": 193.1,
+          "yield_ml_bu_ac": 189.4
+        },
+        "17105": {
+          "acres": 0,
+          "yield_bu_ac": 195.1,
+          "yield_ml_bu_ac": 196.7
+        },
+        "17111": {
+          "acres": 0,
+          "yield_bu_ac": 188.7,
+          "yield_ml_bu_ac": 178.8
+        },
+        "17113": {
+          "acres": 0,
+          "yield_bu_ac": 195.1,
+          "yield_ml_bu_ac": 188.6
+        },
+        "17115": {
+          "acres": 0,
+          "yield_bu_ac": 194.6,
+          "yield_ml_bu_ac": 189.1
+        },
+        "17117": {
+          "acres": 0,
+          "yield_bu_ac": 184.6,
+          "yield_ml_bu_ac": 184.5
+        },
+        "17119": {
+          "acres": 0,
+          "yield_bu_ac": 182.4,
+          "yield_ml_bu_ac": 180.3
+        },
+        "17121": {
+          "acres": 0,
+          "yield_bu_ac": 184.6,
+          "yield_ml_bu_ac": 175.0
+        },
+        "17123": {
+          "acres": 0,
+          "yield_bu_ac": 196.5,
+          "yield_ml_bu_ac": 194.0
+        },
+        "17125": {
+          "acres": 0,
+          "yield_bu_ac": 183.7,
+          "yield_ml_bu_ac": 171.8
+        },
+        "17127": {
+          "acres": 0,
+          "yield_bu_ac": 187.0,
+          "yield_ml_bu_ac": 171.6
+        },
+        "17129": {
+          "acres": 0,
+          "yield_bu_ac": 190.1,
+          "yield_ml_bu_ac": 193.0
+        },
+        "17133": {
+          "acres": 0,
+          "yield_bu_ac": 179.5,
+          "yield_ml_bu_ac": 170.7
+        },
+        "17139": {
+          "acres": 0,
+          "yield_bu_ac": 196.1,
+          "yield_ml_bu_ac": 191.9
+        },
+        "17141": {
+          "acres": 0,
+          "yield_bu_ac": 192.2,
+          "yield_ml_bu_ac": 193.9
+        },
+        "17143": {
+          "acres": 0,
+          "yield_bu_ac": 192.6,
+          "yield_ml_bu_ac": 181.6
+        },
+        "17145": {
+          "acres": 0,
+          "yield_bu_ac": 184.3,
+          "yield_ml_bu_ac": 174.7
+        },
+        "17147": {
+          "acres": 0,
+          "yield_bu_ac": 200.4,
+          "yield_ml_bu_ac": 188.7
+        },
+        "17151": {
+          "acres": 0,
+          "yield_bu_ac": 187.2,
+          "yield_ml_bu_ac": 175.7
+        },
+        "17153": {
+          "acres": 0,
+          "yield_bu_ac": 185.8,
+          "yield_ml_bu_ac": 172.9
+        },
+        "17155": {
+          "acres": 0,
+          "yield_bu_ac": 194.2,
+          "yield_ml_bu_ac": 190.5
+        },
+        "17157": {
+          "acres": 0,
+          "yield_bu_ac": 183.0,
+          "yield_ml_bu_ac": 173.4
+        },
+        "17159": {
+          "acres": 0,
+          "yield_bu_ac": 184.5,
+          "yield_ml_bu_ac": 181.4
+        },
+        "17161": {
+          "acres": 0,
+          "yield_bu_ac": 187.1,
+          "yield_ml_bu_ac": 191.9
+        },
+        "17163": {
+          "acres": 0,
+          "yield_bu_ac": 184.7,
+          "yield_ml_bu_ac": 180.3
+        },
+        "17167": {
+          "acres": 0,
+          "yield_bu_ac": 193.5,
+          "yield_ml_bu_ac": 189.6
+        },
+        "17173": {
+          "acres": 0,
+          "yield_bu_ac": 192.5,
+          "yield_ml_bu_ac": 179.8
+        },
+        "17175": {
+          "acres": 0,
+          "yield_bu_ac": 191.5,
+          "yield_ml_bu_ac": 190.9
+        },
+        "17177": {
+          "acres": 0,
+          "yield_bu_ac": 185.2,
+          "yield_ml_bu_ac": 188.1
+        },
+        "17179": {
+          "acres": 0,
+          "yield_bu_ac": 194.6,
+          "yield_ml_bu_ac": 183.7
+        },
+        "17183": {
+          "acres": 0,
+          "yield_bu_ac": 195.3,
+          "yield_ml_bu_ac": 188.1
+        },
+        "17185": {
+          "acres": 0,
+          "yield_bu_ac": 185.3,
+          "yield_ml_bu_ac": 185.6
+        },
+        "17189": {
+          "acres": 0,
+          "yield_bu_ac": 184.3,
+          "yield_ml_bu_ac": 182.8
+        },
+        "17191": {
+          "acres": 0,
+          "yield_bu_ac": 184.8,
+          "yield_ml_bu_ac": 180.7
+        },
+        "17195": {
+          "acres": 0,
+          "yield_bu_ac": 192.8,
+          "yield_ml_bu_ac": 193.3
+        },
+        "17197": {
+          "acres": 0,
+          "yield_bu_ac": 184.2,
+          "yield_ml_bu_ac": 187.0
+        },
+        "17201": {
+          "acres": 0,
+          "yield_bu_ac": 185.1,
+          "yield_ml_bu_ac": 190.3
+        },
+        "17203": {
+          "acres": 0,
+          "yield_bu_ac": 197.7,
+          "yield_ml_bu_ac": 190.3
+        }
+      },
+      "indiana": {
+        "18001": {
+          "acres": 0,
+          "yield_bu_ac": 190.3,
+          "yield_ml_bu_ac": 186.2
+        },
+        "18003": {
+          "acres": 0,
+          "yield_bu_ac": 188.8,
+          "yield_ml_bu_ac": 195.4
+        },
+        "18005": {
+          "acres": 0,
+          "yield_bu_ac": 184.2,
+          "yield_ml_bu_ac": 172.5
+        },
+        "18007": {
+          "acres": 0,
+          "yield_bu_ac": 191.7,
+          "yield_ml_bu_ac": 184.9
+        },
+        "18009": {
+          "acres": 0,
+          "yield_bu_ac": 181.2,
+          "yield_ml_bu_ac": 185.5
+        },
+        "18011": {
+          "acres": 0,
+          "yield_bu_ac": 191.4,
+          "yield_ml_bu_ac": 188.7
+        },
+        "18015": {
+          "acres": 0,
+          "yield_bu_ac": 191.5,
+          "yield_ml_bu_ac": 183.7
+        },
+        "18017": {
+          "acres": 0,
+          "yield_bu_ac": 190.0,
+          "yield_ml_bu_ac": 188.1
+        },
+        "18021": {
+          "acres": 0,
+          "yield_bu_ac": 188.1,
+          "yield_ml_bu_ac": 176.8
+        },
+        "18023": {
+          "acres": 0,
+          "yield_bu_ac": 184.3,
+          "yield_ml_bu_ac": 203.7
+        },
+        "18027": {
+          "acres": 0,
+          "yield_bu_ac": 186.8,
+          "yield_ml_bu_ac": 183.2
+        },
+        "18031": {
+          "acres": 0,
+          "yield_bu_ac": 187.6,
+          "yield_ml_bu_ac": 179.6
+        },
+        "18033": {
+          "acres": 0,
+          "yield_bu_ac": 180.7,
+          "yield_ml_bu_ac": 175.6
+        },
+        "18035": {
+          "acres": 0,
+          "yield_bu_ac": 185.6,
+          "yield_ml_bu_ac": 174.1
+        },
+        "18037": {
+          "acres": 0,
+          "yield_bu_ac": 180.4,
+          "yield_ml_bu_ac": 174.9
+        },
+        "18041": {
+          "acres": 0,
+          "yield_bu_ac": 188.5,
+          "yield_ml_bu_ac": 174.7
+        },
+        "18047": {
+          "acres": 0,
+          "yield_bu_ac": 186.6,
+          "yield_ml_bu_ac": 193.3
+        },
+        "18049": {
+          "acres": 0,
+          "yield_bu_ac": 182.0,
+          "yield_ml_bu_ac": 169.0
+        },
+        "18051": {
+          "acres": 0,
+          "yield_bu_ac": 181.7,
+          "yield_ml_bu_ac": 182.4
+        },
+        "18053": {
+          "acres": 0,
+          "yield_bu_ac": 191.4,
+          "yield_ml_bu_ac": 185.8
+        },
+        "18055": {
+          "acres": 0,
+          "yield_bu_ac": 185.2,
+          "yield_ml_bu_ac": 179.5
+        },
+        "18057": {
+          "acres": 0,
+          "yield_bu_ac": 183.5,
+          "yield_ml_bu_ac": 177.5
+        },
+        "18059": {
+          "acres": 0,
+          "yield_bu_ac": 186.8,
+          "yield_ml_bu_ac": 191.9
+        },
+        "18061": {
+          "acres": 0,
+          "yield_bu_ac": 183.0,
+          "yield_ml_bu_ac": 158.7
+        },
+        "18063": {
+          "acres": 0,
+          "yield_bu_ac": 189.8,
+          "yield_ml_bu_ac": 180.6
+        },
+        "18065": {
+          "acres": 0,
+          "yield_bu_ac": 187.2,
+          "yield_ml_bu_ac": 175.5
+        },
+        "18067": {
+          "acres": 0,
+          "yield_bu_ac": 188.6,
+          "yield_ml_bu_ac": 186.2
+        },
+        "18073": {
+          "acres": 0,
+          "yield_bu_ac": 185.2,
+          "yield_ml_bu_ac": 179.5
+        },
+        "18075": {
+          "acres": 0,
+          "yield_bu_ac": 191.9,
+          "yield_ml_bu_ac": 186.3
+        },
+        "18081": {
+          "acres": 0,
+          "yield_bu_ac": 186.6,
+          "yield_ml_bu_ac": 174.2
+        },
+        "18085": {
+          "acres": 0,
+          "yield_bu_ac": 179.3,
+          "yield_ml_bu_ac": 170.0
+        },
+        "18087": {
+          "acres": 0,
+          "yield_bu_ac": 172.3,
+          "yield_ml_bu_ac": 152.6
+        },
+        "18089": {
+          "acres": 0,
+          "yield_bu_ac": 177.6,
+          "yield_ml_bu_ac": 171.2
+        },
+        "18091": {
+          "acres": 0,
+          "yield_bu_ac": 183.7,
+          "yield_ml_bu_ac": 165.4
+        },
+        "18095": {
+          "acres": 0,
+          "yield_bu_ac": 189.3,
+          "yield_ml_bu_ac": 185.0
+        },
+        "18097": {
+          "acres": 0,
+          "yield_bu_ac": 185.0,
+          "yield_ml_bu_ac": 177.4
+        },
+        "18099": {
+          "acres": 0,
+          "yield_bu_ac": 186.6,
+          "yield_ml_bu_ac": 165.5
+        },
+        "18103": {
+          "acres": 0,
+          "yield_bu_ac": 191.2,
+          "yield_ml_bu_ac": 186.0
+        },
+        "18107": {
+          "acres": 0,
+          "yield_bu_ac": 189.7,
+          "yield_ml_bu_ac": 179.4
+        },
+        "18109": {
+          "acres": 0,
+          "yield_bu_ac": 184.8,
+          "yield_ml_bu_ac": 178.0
+        },
+        "18111": {
+          "acres": 0,
+          "yield_bu_ac": 184.9,
+          "yield_ml_bu_ac": 182.6
+        },
+        "18113": {
+          "acres": 0,
+          "yield_bu_ac": 182.9,
+          "yield_ml_bu_ac": 172.2
+        },
+        "18123": {
+          "acres": 0,
+          "yield_bu_ac": 186.8,
+          "yield_ml_bu_ac": 173.0
+        },
+        "18129": {
+          "acres": 0,
+          "yield_bu_ac": 181.2,
+          "yield_ml_bu_ac": 179.1
+        },
+        "18135": {
+          "acres": 0,
+          "yield_bu_ac": 186.8,
+          "yield_ml_bu_ac": 179.2
+        },
+        "18139": {
+          "acres": 0,
+          "yield_bu_ac": 187.7,
+          "yield_ml_bu_ac": 197.1
+        },
+        "18141": {
+          "acres": 0,
+          "yield_bu_ac": 180.4,
+          "yield_ml_bu_ac": 174.7
+        },
+        "18145": {
+          "acres": 0,
+          "yield_bu_ac": 186.5,
+          "yield_ml_bu_ac": 180.1
+        },
+        "18147": {
+          "acres": 0,
+          "yield_bu_ac": 184.6,
+          "yield_ml_bu_ac": 181.8
+        },
+        "18151": {
+          "acres": 0,
+          "yield_bu_ac": 175.8,
+          "yield_ml_bu_ac": 163.4
+        },
+        "18153": {
+          "acres": 0,
+          "yield_bu_ac": 184.4,
+          "yield_ml_bu_ac": 171.8
+        },
+        "18157": {
+          "acres": 0,
+          "yield_bu_ac": 189.1,
+          "yield_ml_bu_ac": 187.0
+        },
+        "18159": {
+          "acres": 0,
+          "yield_bu_ac": 188.8,
+          "yield_ml_bu_ac": 198.5
+        },
+        "18161": {
+          "acres": 0,
+          "yield_bu_ac": 185.6,
+          "yield_ml_bu_ac": 188.8
+        },
+        "18171": {
+          "acres": 0,
+          "yield_bu_ac": 186.4,
+          "yield_ml_bu_ac": 189.3
+        },
+        "18175": {
+          "acres": 0,
+          "yield_bu_ac": 180.9,
+          "yield_ml_bu_ac": 166.2
+        },
+        "18177": {
+          "acres": 0,
+          "yield_bu_ac": 191.0,
+          "yield_ml_bu_ac": 184.0
+        },
+        "18179": {
+          "acres": 0,
+          "yield_bu_ac": 188.5,
+          "yield_ml_bu_ac": 186.4
+        },
+        "18181": {
+          "acres": 0,
+          "yield_bu_ac": 190.9,
+          "yield_ml_bu_ac": 190.4
+        },
+        "18183": {
+          "acres": 0,
+          "yield_bu_ac": 191.0,
+          "yield_ml_bu_ac": 180.8
+        }
+      },
+      "minnesota": {
+        "27001": {
+          "acres": 0,
+          "yield_bu_ac": 154.9,
+          "yield_ml_bu_ac": 148.5
+        },
+        "27003": {
+          "acres": 0,
+          "yield_bu_ac": 149.9,
+          "yield_ml_bu_ac": 155.0
+        },
+        "27005": {
+          "acres": 0,
+          "yield_bu_ac": 155.3,
+          "yield_ml_bu_ac": 155.1
+        },
+        "27009": {
+          "acres": 0,
+          "yield_bu_ac": 154.3,
+          "yield_ml_bu_ac": 149.6
+        },
+        "27011": {
+          "acres": 0,
+          "yield_bu_ac": 176.0,
+          "yield_ml_bu_ac": 185.5
+        },
+        "27013": {
+          "acres": 0,
+          "yield_bu_ac": 190.3,
+          "yield_ml_bu_ac": 195.7
+        },
+        "27015": {
+          "acres": 0,
+          "yield_bu_ac": 187.1,
+          "yield_ml_bu_ac": 190.5
+        },
+        "27017": {
+          "acres": 0,
+          "yield_bu_ac": 156.0,
+          "yield_ml_bu_ac": 143.9
+        },
+        "27019": {
+          "acres": 0,
+          "yield_bu_ac": 182.2,
+          "yield_ml_bu_ac": 177.0
+        },
+        "27023": {
+          "acres": 0,
+          "yield_bu_ac": 184.1,
+          "yield_ml_bu_ac": 188.1
+        },
+        "27027": {
+          "acres": 0,
+          "yield_bu_ac": 156.7,
+          "yield_ml_bu_ac": 171.2
+        },
+        "27029": {
+          "acres": 0,
+          "yield_bu_ac": 159.6,
+          "yield_ml_bu_ac": 154.1
+        },
+        "27033": {
+          "acres": 0,
+          "yield_bu_ac": 178.5,
+          "yield_ml_bu_ac": 192.0
+        },
+        "27035": {
+          "acres": 0,
+          "yield_bu_ac": 148.3,
+          "yield_ml_bu_ac": 139.2
+        },
+        "27037": {
+          "acres": 0,
+          "yield_bu_ac": 178.0,
+          "yield_ml_bu_ac": 177.7
+        },
+        "27039": {
+          "acres": 0,
+          "yield_bu_ac": 185.2,
+          "yield_ml_bu_ac": 194.7
+        },
+        "27041": {
+          "acres": 0,
+          "yield_bu_ac": 168.3,
+          "yield_ml_bu_ac": 165.1
+        },
+        "27043": {
+          "acres": 0,
+          "yield_bu_ac": 194.8,
+          "yield_ml_bu_ac": 197.4
+        },
+        "27045": {
+          "acres": 0,
+          "yield_bu_ac": 189.2,
+          "yield_ml_bu_ac": 192.6
+        },
+        "27047": {
+          "acres": 0,
+          "yield_bu_ac": 192.2,
+          "yield_ml_bu_ac": 183.0
+        },
+        "27049": {
+          "acres": 0,
+          "yield_bu_ac": 180.9,
+          "yield_ml_bu_ac": 187.5
+        },
+        "27051": {
+          "acres": 0,
+          "yield_bu_ac": 161.3,
+          "yield_ml_bu_ac": 182.0
+        },
+        "27055": {
+          "acres": 0,
+          "yield_bu_ac": 187.0,
+          "yield_ml_bu_ac": 184.1
+        },
+        "27057": {
+          "acres": 0,
+          "yield_bu_ac": 143.4,
+          "yield_ml_bu_ac": 142.4
+        },
+        "27059": {
+          "acres": 0,
+          "yield_bu_ac": 159.1,
+          "yield_ml_bu_ac": 153.3
+        },
+        "27063": {
+          "acres": 0,
+          "yield_bu_ac": 177.3,
+          "yield_ml_bu_ac": 182.6
+        },
+        "27065": {
+          "acres": 0,
+          "yield_bu_ac": 166.9,
+          "yield_ml_bu_ac": 166.9
+        },
+        "27067": {
+          "acres": 0,
+          "yield_bu_ac": 181.7,
+          "yield_ml_bu_ac": 186.0
+        },
+        "27073": {
+          "acres": 0,
+          "yield_bu_ac": 178.1,
+          "yield_ml_bu_ac": 185.5
+        },
+        "27079": {
+          "acres": 0,
+          "yield_bu_ac": 185.9,
+          "yield_ml_bu_ac": 185.5
+        },
+        "27085": {
+          "acres": 0,
+          "yield_bu_ac": 186.0,
+          "yield_ml_bu_ac": 184.1
+        },
+        "27087": {
+          "acres": 0,
+          "yield_bu_ac": 154.7,
+          "yield_ml_bu_ac": 156.0
+        },
+        "27089": {
+          "acres": 0,
+          "yield_bu_ac": 159.7,
+          "yield_ml_bu_ac": 177.8
+        },
+        "27093": {
+          "acres": 0,
+          "yield_bu_ac": 178.1,
+          "yield_ml_bu_ac": 171.4
+        },
+        "27095": {
+          "acres": 0,
+          "yield_bu_ac": 166.1,
+          "yield_ml_bu_ac": 159.2
+        },
+        "27097": {
+          "acres": 0,
+          "yield_bu_ac": 144.0,
+          "yield_ml_bu_ac": 138.4
+        },
+        "27099": {
+          "acres": 0,
+          "yield_bu_ac": 192.1,
+          "yield_ml_bu_ac": 194.0
+        },
+        "27103": {
+          "acres": 0,
+          "yield_bu_ac": 186.8,
+          "yield_ml_bu_ac": 182.2
+        },
+        "27107": {
+          "acres": 0,
+          "yield_bu_ac": 151.4,
+          "yield_ml_bu_ac": 177.0
+        },
+        "27109": {
+          "acres": 0,
+          "yield_bu_ac": 182.7,
+          "yield_ml_bu_ac": 185.7
+        },
+        "27111": {
+          "acres": 0,
+          "yield_bu_ac": 158.4,
+          "yield_ml_bu_ac": 157.6
+        },
+        "27113": {
+          "acres": 0,
+          "yield_bu_ac": 154.6,
+          "yield_ml_bu_ac": 165.8
+        },
+        "27115": {
+          "acres": 0,
+          "yield_bu_ac": 161.7,
+          "yield_ml_bu_ac": 147.2
+        },
+        "27117": {
+          "acres": 0,
+          "yield_bu_ac": 171.0,
+          "yield_ml_bu_ac": 180.5
+        },
+        "27119": {
+          "acres": 0,
+          "yield_bu_ac": 159.8,
+          "yield_ml_bu_ac": 173.5
+        },
+        "27125": {
+          "acres": 0,
+          "yield_bu_ac": 162.2,
+          "yield_ml_bu_ac": 174.3
+        },
+        "27129": {
+          "acres": 0,
+          "yield_bu_ac": 183.7,
+          "yield_ml_bu_ac": 189.3
+        },
+        "27131": {
+          "acres": 0,
+          "yield_bu_ac": 183.1,
+          "yield_ml_bu_ac": 178.7
+        },
+        "27133": {
+          "acres": 0,
+          "yield_bu_ac": 168.2,
+          "yield_ml_bu_ac": 183.4
+        },
+        "27139": {
+          "acres": 0,
+          "yield_bu_ac": 181.2,
+          "yield_ml_bu_ac": 181.4
+        },
+        "27141": {
+          "acres": 0,
+          "yield_bu_ac": 132.7,
+          "yield_ml_bu_ac": 143.0
+        },
+        "27143": {
+          "acres": 0,
+          "yield_bu_ac": 184.8,
+          "yield_ml_bu_ac": 181.6
+        },
+        "27145": {
+          "acres": 0,
+          "yield_bu_ac": 170.1,
+          "yield_ml_bu_ac": 158.4
+        },
+        "27147": {
+          "acres": 0,
+          "yield_bu_ac": 188.0,
+          "yield_ml_bu_ac": 177.1
+        },
+        "27149": {
+          "acres": 0,
+          "yield_bu_ac": 174.8,
+          "yield_ml_bu_ac": 187.3
+        },
+        "27151": {
+          "acres": 0,
+          "yield_bu_ac": 179.1,
+          "yield_ml_bu_ac": 178.7
+        },
+        "27155": {
+          "acres": 0,
+          "yield_bu_ac": 167.2,
+          "yield_ml_bu_ac": 184.3
+        },
+        "27157": {
+          "acres": 0,
+          "yield_bu_ac": 182.3,
+          "yield_ml_bu_ac": 197.8
+        },
+        "27159": {
+          "acres": 0,
+          "yield_bu_ac": 143.0,
+          "yield_ml_bu_ac": 144.7
+        },
+        "27161": {
+          "acres": 0,
+          "yield_bu_ac": 186.8,
+          "yield_ml_bu_ac": 187.5
+        },
+        "27163": {
+          "acres": 0,
+          "yield_bu_ac": 172.6,
+          "yield_ml_bu_ac": 162.3
+        },
+        "27165": {
+          "acres": 0,
+          "yield_bu_ac": 187.9,
+          "yield_ml_bu_ac": 195.8
+        },
+        "27167": {
+          "acres": 0,
+          "yield_bu_ac": 157.9,
+          "yield_ml_bu_ac": 180.3
+        },
+        "27169": {
+          "acres": 0,
+          "yield_bu_ac": 182.9,
+          "yield_ml_bu_ac": 179.8
+        },
+        "27171": {
+          "acres": 0,
+          "yield_bu_ac": 168.5,
+          "yield_ml_bu_ac": 159.1
+        }
+      },
+      "missouri": {
+        "29005": {
+          "acres": 0,
+          "yield_bu_ac": 183.6,
+          "yield_ml_bu_ac": 185.3
+        },
+        "29007": {
+          "acres": 0,
+          "yield_bu_ac": 190.4,
+          "yield_ml_bu_ac": 177.2
+        },
+        "29011": {
+          "acres": 0,
+          "yield_bu_ac": 165.1,
+          "yield_ml_bu_ac": 148.4
+        },
+        "29013": {
+          "acres": 0,
+          "yield_bu_ac": 185.9,
+          "yield_ml_bu_ac": 167.6
+        },
+        "29019": {
+          "acres": 0,
+          "yield_bu_ac": 190.9,
+          "yield_ml_bu_ac": 166.0
+        },
+        "29025": {
+          "acres": 0,
+          "yield_bu_ac": 184.9,
+          "yield_ml_bu_ac": 180.6
+        },
+        "29031": {
+          "acres": 0,
+          "yield_bu_ac": 187.2,
+          "yield_ml_bu_ac": 186.1
+        },
+        "29033": {
+          "acres": 0,
+          "yield_bu_ac": 191.8,
+          "yield_ml_bu_ac": 183.0
+        },
+        "29037": {
+          "acres": 0,
+          "yield_bu_ac": 196.8,
+          "yield_ml_bu_ac": 181.3
+        },
+        "29041": {
+          "acres": 0,
+          "yield_bu_ac": 189.5,
+          "yield_ml_bu_ac": 185.8
+        },
+        "29045": {
+          "acres": 0,
+          "yield_bu_ac": 187.9,
+          "yield_ml_bu_ac": 177.0
+        },
+        "29049": {
+          "acres": 0,
+          "yield_bu_ac": 186.9,
+          "yield_ml_bu_ac": 178.9
+        },
+        "29057": {
+          "acres": 0,
+          "yield_bu_ac": 168.1,
+          "yield_ml_bu_ac": 149.3
+        },
+        "29069": {
+          "acres": 0,
+          "yield_bu_ac": 181.4,
+          "yield_ml_bu_ac": 166.6
+        },
+        "29071": {
+          "acres": 0,
+          "yield_bu_ac": 185.6,
+          "yield_ml_bu_ac": 166.8
+        },
+        "29073": {
+          "acres": 0,
+          "yield_bu_ac": 188.2,
+          "yield_ml_bu_ac": 174.3
+        },
+        "29081": {
+          "acres": 0,
+          "yield_bu_ac": 181.7,
+          "yield_ml_bu_ac": 170.1
+        },
+        "29091": {
+          "acres": 0,
+          "yield_bu_ac": 175.5,
+          "yield_ml_bu_ac": 146.2
+        },
+        "29097": {
+          "acres": 0,
+          "yield_bu_ac": 159.2,
+          "yield_ml_bu_ac": 142.6
+        },
+        "29107": {
+          "acres": 0,
+          "yield_bu_ac": 197.3,
+          "yield_ml_bu_ac": 178.0
+        },
+        "29111": {
+          "acres": 0,
+          "yield_bu_ac": 184.0,
+          "yield_ml_bu_ac": 176.3
+        },
+        "29113": {
+          "acres": 0,
+          "yield_bu_ac": 187.4,
+          "yield_ml_bu_ac": 172.0
+        },
+        "29117": {
+          "acres": 0,
+          "yield_bu_ac": 184.6,
+          "yield_ml_bu_ac": 184.2
+        },
+        "29127": {
+          "acres": 0,
+          "yield_bu_ac": 190.8,
+          "yield_ml_bu_ac": 180.2
+        },
+        "29131": {
+          "acres": 0,
+          "yield_bu_ac": 181.5,
+          "yield_ml_bu_ac": 144.7
+        },
+        "29133": {
+          "acres": 0,
+          "yield_bu_ac": 195.1,
+          "yield_ml_bu_ac": 172.8
+        },
+        "29139": {
+          "acres": 0,
+          "yield_bu_ac": 192.5,
+          "yield_ml_bu_ac": 165.8
+        },
+        "29143": {
+          "acres": 0,
+          "yield_bu_ac": 184.3,
+          "yield_ml_bu_ac": 161.7
+        },
+        "29145": {
+          "acres": 0,
+          "yield_bu_ac": 158.9,
+          "yield_ml_bu_ac": 137.6
+        },
+        "29151": {
+          "acres": 0,
+          "yield_bu_ac": 184.4,
+          "yield_ml_bu_ac": 161.3
+        },
+        "29159": {
+          "acres": 0,
+          "yield_bu_ac": 189.5,
+          "yield_ml_bu_ac": 179.9
+        },
+        "29163": {
+          "acres": 0,
+          "yield_bu_ac": 186.3,
+          "yield_ml_bu_ac": 175.2
+        },
+        "29165": {
+          "acres": 0,
+          "yield_bu_ac": 187.0,
+          "yield_ml_bu_ac": 182.2
+        },
+        "29173": {
+          "acres": 0,
+          "yield_bu_ac": 186.9,
+          "yield_ml_bu_ac": 174.0
+        },
+        "29175": {
+          "acres": 0,
+          "yield_bu_ac": 192.7,
+          "yield_ml_bu_ac": 178.6
+        },
+        "29177": {
+          "acres": 0,
+          "yield_bu_ac": 190.0,
+          "yield_ml_bu_ac": 183.9
+        },
+        "29185": {
+          "acres": 0,
+          "yield_bu_ac": 180.7,
+          "yield_ml_bu_ac": 145.6
+        },
+        "29186": {
+          "acres": 0,
+          "yield_bu_ac": 191.7,
+          "yield_ml_bu_ac": 159.9
+        },
+        "29195": {
+          "acres": 0,
+          "yield_bu_ac": 193.3,
+          "yield_ml_bu_ac": 179.9
+        },
+        "29205": {
+          "acres": 0,
+          "yield_bu_ac": 192.1,
+          "yield_ml_bu_ac": 177.3
+        },
+        "29207": {
+          "acres": 0,
+          "yield_bu_ac": 183.9,
+          "yield_ml_bu_ac": 165.7
+        },
+        "29211": {
+          "acres": 0,
+          "yield_bu_ac": 189.3,
+          "yield_ml_bu_ac": 167.5
+        },
+        "29219": {
+          "acres": 0,
+          "yield_bu_ac": 188.2,
+          "yield_ml_bu_ac": 186.5
+        },
+        "29227": {
+          "acres": 0,
+          "yield_bu_ac": 185.6,
+          "yield_ml_bu_ac": 175.3
+        }
+      },
+      "wisconsin": {
+        "55001": {
+          "acres": 0,
+          "yield_bu_ac": 165.9,
+          "yield_ml_bu_ac": 168.6
+        },
+        "55005": {
+          "acres": 0,
+          "yield_bu_ac": 148.0,
+          "yield_ml_bu_ac": 154.5
+        },
+        "55009": {
+          "acres": 0,
+          "yield_bu_ac": 175.4,
+          "yield_ml_bu_ac": 180.6
+        },
+        "55011": {
+          "acres": 0,
+          "yield_bu_ac": 172.3,
+          "yield_ml_bu_ac": 171.2
+        },
+        "55013": {
+          "acres": 0,
+          "yield_bu_ac": 146.7,
+          "yield_ml_bu_ac": 140.7
+        },
+        "55015": {
+          "acres": 0,
+          "yield_bu_ac": 170.0,
+          "yield_ml_bu_ac": 160.7
+        },
+        "55017": {
+          "acres": 0,
+          "yield_bu_ac": 156.2,
+          "yield_ml_bu_ac": 158.7
+        },
+        "55019": {
+          "acres": 0,
+          "yield_bu_ac": 169.3,
+          "yield_ml_bu_ac": 160.3
+        },
+        "55021": {
+          "acres": 0,
+          "yield_bu_ac": 178.1,
+          "yield_ml_bu_ac": 185.6
+        },
+        "55023": {
+          "acres": 0,
+          "yield_bu_ac": 182.3,
+          "yield_ml_bu_ac": 180.7
+        },
+        "55025": {
+          "acres": 0,
+          "yield_bu_ac": 180.3,
+          "yield_ml_bu_ac": 183.0
+        },
+        "55027": {
+          "acres": 0,
+          "yield_bu_ac": 177.2,
+          "yield_ml_bu_ac": 174.1
+        },
+        "55029": {
+          "acres": 0,
+          "yield_bu_ac": 157.3,
+          "yield_ml_bu_ac": 175.3
+        },
+        "55033": {
+          "acres": 0,
+          "yield_bu_ac": 156.7,
+          "yield_ml_bu_ac": 157.1
+        },
+        "55035": {
+          "acres": 0,
+          "yield_bu_ac": 161.8,
+          "yield_ml_bu_ac": 161.0
+        },
+        "55039": {
+          "acres": 0,
+          "yield_bu_ac": 172.6,
+          "yield_ml_bu_ac": 175.6
+        },
+        "55041": {
+          "acres": 0,
+          "yield_bu_ac": 148.0,
+          "yield_ml_bu_ac": 140.7
+        },
+        "55043": {
+          "acres": 0,
+          "yield_bu_ac": 185.8,
+          "yield_ml_bu_ac": 189.1
+        },
+        "55045": {
+          "acres": 0,
+          "yield_bu_ac": 182.2,
+          "yield_ml_bu_ac": 188.2
+        },
+        "55047": {
+          "acres": 0,
+          "yield_bu_ac": 176.0,
+          "yield_ml_bu_ac": 182.9
+        },
+        "55049": {
+          "acres": 0,
+          "yield_bu_ac": 179.6,
+          "yield_ml_bu_ac": 186.4
+        },
+        "55053": {
+          "acres": 0,
+          "yield_bu_ac": 176.2,
+          "yield_ml_bu_ac": 171.4
+        },
+        "55055": {
+          "acres": 0,
+          "yield_bu_ac": 179.1,
+          "yield_ml_bu_ac": 181.7
+        },
+        "55057": {
+          "acres": 0,
+          "yield_bu_ac": 173.5,
+          "yield_ml_bu_ac": 173.1
+        },
+        "55059": {
+          "acres": 0,
+          "yield_bu_ac": 178.1,
+          "yield_ml_bu_ac": 187.7
+        },
+        "55061": {
+          "acres": 0,
+          "yield_bu_ac": 160.5,
+          "yield_ml_bu_ac": 167.3
+        },
+        "55063": {
+          "acres": 0,
+          "yield_bu_ac": 179.7,
+          "yield_ml_bu_ac": 186.3
+        },
+        "55065": {
+          "acres": 0,
+          "yield_bu_ac": 180.9,
+          "yield_ml_bu_ac": 191.5
+        },
+        "55067": {
+          "acres": 0,
+          "yield_bu_ac": 160.4,
+          "yield_ml_bu_ac": 150.7
+        },
+        "55069": {
+          "acres": 0,
+          "yield_bu_ac": 153.9,
+          "yield_ml_bu_ac": 144.0
+        },
+        "55071": {
+          "acres": 0,
+          "yield_bu_ac": 156.6,
+          "yield_ml_bu_ac": 164.8
+        },
+        "55073": {
+          "acres": 0,
+          "yield_bu_ac": 155.4,
+          "yield_ml_bu_ac": 154.0
+        },
+        "55075": {
+          "acres": 0,
+          "yield_bu_ac": 166.9,
+          "yield_ml_bu_ac": 181.2
+        },
+        "55077": {
+          "acres": 0,
+          "yield_bu_ac": 180.4,
+          "yield_ml_bu_ac": 176.0
+        },
+        "55081": {
+          "acres": 0,
+          "yield_bu_ac": 176.6,
+          "yield_ml_bu_ac": 172.6
+        },
+        "55083": {
+          "acres": 0,
+          "yield_bu_ac": 173.8,
+          "yield_ml_bu_ac": 178.5
+        },
+        "55087": {
+          "acres": 0,
+          "yield_bu_ac": 177.9,
+          "yield_ml_bu_ac": 186.6
+        },
+        "55089": {
+          "acres": 0,
+          "yield_bu_ac": 170.1,
+          "yield_ml_bu_ac": 179.6
+        },
+        "55091": {
+          "acres": 0,
+          "yield_bu_ac": 166.3,
+          "yield_ml_bu_ac": 167.0
+        },
+        "55093": {
+          "acres": 0,
+          "yield_bu_ac": 167.6,
+          "yield_ml_bu_ac": 177.5
+        },
+        "55095": {
+          "acres": 0,
+          "yield_bu_ac": 159.4,
+          "yield_ml_bu_ac": 160.2
+        },
+        "55097": {
+          "acres": 0,
+          "yield_bu_ac": 174.4,
+          "yield_ml_bu_ac": 155.7
+        },
+        "55099": {
+          "acres": 0,
+          "yield_bu_ac": 140.2,
+          "yield_ml_bu_ac": 134.4
+        },
+        "55101": {
+          "acres": 0,
+          "yield_bu_ac": 178.4,
+          "yield_ml_bu_ac": 192.2
+        },
+        "55103": {
+          "acres": 0,
+          "yield_bu_ac": 178.8,
+          "yield_ml_bu_ac": 177.1
+        },
+        "55105": {
+          "acres": 0,
+          "yield_bu_ac": 181.7,
+          "yield_ml_bu_ac": 184.8
+        },
+        "55107": {
+          "acres": 0,
+          "yield_bu_ac": 145.9,
+          "yield_ml_bu_ac": 154.1
+        },
+        "55109": {
+          "acres": 0,
+          "yield_bu_ac": 158.5,
+          "yield_ml_bu_ac": 155.7
+        },
+        "55111": {
+          "acres": 0,
+          "yield_bu_ac": 179.1,
+          "yield_ml_bu_ac": 174.9
+        },
+        "55115": {
+          "acres": 0,
+          "yield_bu_ac": 173.2,
+          "yield_ml_bu_ac": 176.0
+        },
+        "55117": {
+          "acres": 0,
+          "yield_bu_ac": 165.3,
+          "yield_ml_bu_ac": 168.3
+        },
+        "55119": {
+          "acres": 0,
+          "yield_bu_ac": 150.6,
+          "yield_ml_bu_ac": 151.7
+        },
+        "55121": {
+          "acres": 0,
+          "yield_bu_ac": 174.7,
+          "yield_ml_bu_ac": 165.6
+        },
+        "55123": {
+          "acres": 0,
+          "yield_bu_ac": 177.7,
+          "yield_ml_bu_ac": 179.9
+        },
+        "55127": {
+          "acres": 0,
+          "yield_bu_ac": 177.7,
+          "yield_ml_bu_ac": 186.9
+        },
+        "55129": {
+          "acres": 0,
+          "yield_bu_ac": 138.9,
+          "yield_ml_bu_ac": 139.1
+        },
+        "55131": {
+          "acres": 0,
+          "yield_bu_ac": 174.2,
+          "yield_ml_bu_ac": 167.7
+        },
+        "55133": {
+          "acres": 0,
+          "yield_bu_ac": 176.3,
+          "yield_ml_bu_ac": 179.2
+        },
+        "55135": {
+          "acres": 0,
+          "yield_bu_ac": 173.9,
+          "yield_ml_bu_ac": 155.1
+        },
+        "55137": {
+          "acres": 0,
+          "yield_bu_ac": 177.3,
+          "yield_ml_bu_ac": 171.1
+        },
+        "55139": {
+          "acres": 0,
+          "yield_bu_ac": 178.5,
+          "yield_ml_bu_ac": 180.9
+        },
+        "55141": {
+          "acres": 0,
+          "yield_bu_ac": 174.4,
+          "yield_ml_bu_ac": 162.2
+        }
+      }
+    },
+    "hot": {
+      "illinois": {
+        "17001": {
+          "acres": 0,
+          "yield_bu_ac": 187.8,
+          "yield_ml_bu_ac": 181.3
+        },
+        "17005": {
+          "acres": 0,
+          "yield_bu_ac": 190.6,
+          "yield_ml_bu_ac": 180.6
+        },
+        "17007": {
+          "acres": 0,
+          "yield_bu_ac": 186.2,
+          "yield_ml_bu_ac": 182.8
+        },
+        "17011": {
+          "acres": 0,
+          "yield_bu_ac": 194.6,
+          "yield_ml_bu_ac": 191.5
+        },
+        "17013": {
+          "acres": 0,
+          "yield_bu_ac": 184.3,
+          "yield_ml_bu_ac": 173.8
+        },
+        "17015": {
+          "acres": 0,
+          "yield_bu_ac": 188.2,
+          "yield_ml_bu_ac": 188.8
+        },
+        "17023": {
+          "acres": 0,
+          "yield_bu_ac": 190.2,
+          "yield_ml_bu_ac": 177.0
+        },
+        "17025": {
+          "acres": 0,
+          "yield_bu_ac": 184.3,
+          "yield_ml_bu_ac": 192.6
+        },
+        "17029": {
+          "acres": 0,
+          "yield_bu_ac": 191.7,
+          "yield_ml_bu_ac": 179.1
+        },
+        "17033": {
+          "acres": 0,
+          "yield_bu_ac": 187.5,
+          "yield_ml_bu_ac": 174.2
+        },
+        "17037": {
+          "acres": 0,
+          "yield_bu_ac": 194.5,
+          "yield_ml_bu_ac": 196.6
+        },
+        "17041": {
+          "acres": 0,
+          "yield_bu_ac": 191.7,
+          "yield_ml_bu_ac": 182.5
+        },
+        "17049": {
+          "acres": 0,
+          "yield_bu_ac": 188.8,
+          "yield_ml_bu_ac": 181.5
+        },
+        "17055": {
+          "acres": 0,
+          "yield_bu_ac": 182.3,
+          "yield_ml_bu_ac": 172.2
+        },
+        "17057": {
+          "acres": 0,
+          "yield_bu_ac": 188.4,
+          "yield_ml_bu_ac": 176.9
+        },
+        "17061": {
+          "acres": 0,
+          "yield_bu_ac": 184.2,
+          "yield_ml_bu_ac": 185.2
+        },
+        "17071": {
+          "acres": 0,
+          "yield_bu_ac": 192.5,
+          "yield_ml_bu_ac": 188.8
+        },
+        "17077": {
+          "acres": 0,
+          "yield_bu_ac": 178.6,
+          "yield_ml_bu_ac": 168.6
+        },
+        "17079": {
+          "acres": 0,
+          "yield_bu_ac": 189.1,
+          "yield_ml_bu_ac": 177.9
+        },
+        "17081": {
+          "acres": 0,
+          "yield_bu_ac": 181.5,
+          "yield_ml_bu_ac": 175.5
+        },
+        "17085": {
+          "acres": 0,
+          "yield_bu_ac": 184.0,
+          "yield_ml_bu_ac": 187.7
+        },
+        "17087": {
+          "acres": 0,
+          "yield_bu_ac": 185.6,
+          "yield_ml_bu_ac": 176.3
+        },
+        "17095": {
+          "acres": 0,
+          "yield_bu_ac": 189.8,
+          "yield_ml_bu_ac": 183.9
+        },
+        "17097": {
+          "acres": 0,
+          "yield_bu_ac": 180.7,
+          "yield_ml_bu_ac": 186.2
+        },
+        "17099": {
+          "acres": 0,
+          "yield_bu_ac": 195.4,
+          "yield_ml_bu_ac": 195.5
+        },
+        "17101": {
+          "acres": 0,
+          "yield_bu_ac": 188.7,
+          "yield_ml_bu_ac": 173.4
+        },
+        "17103": {
+          "acres": 0,
+          "yield_bu_ac": 193.6,
+          "yield_ml_bu_ac": 189.3
+        },
+        "17105": {
+          "acres": 0,
+          "yield_bu_ac": 195.1,
+          "yield_ml_bu_ac": 196.7
+        },
+        "17111": {
+          "acres": 0,
+          "yield_bu_ac": 187.7,
+          "yield_ml_bu_ac": 179.2
+        },
+        "17113": {
+          "acres": 0,
+          "yield_bu_ac": 191.2,
+          "yield_ml_bu_ac": 184.5
+        },
+        "17115": {
+          "acres": 0,
+          "yield_bu_ac": 191.7,
+          "yield_ml_bu_ac": 182.7
+        },
+        "17117": {
+          "acres": 0,
+          "yield_bu_ac": 184.2,
+          "yield_ml_bu_ac": 182.1
+        },
+        "17119": {
+          "acres": 0,
+          "yield_bu_ac": 182.3,
+          "yield_ml_bu_ac": 193.7
+        },
+        "17121": {
+          "acres": 0,
+          "yield_bu_ac": 184.7,
+          "yield_ml_bu_ac": 173.1
+        },
+        "17123": {
+          "acres": 0,
+          "yield_bu_ac": 196.4,
+          "yield_ml_bu_ac": 192.9
+        },
+        "17125": {
+          "acres": 0,
+          "yield_bu_ac": 182.9,
+          "yield_ml_bu_ac": 170.9
+        },
+        "17127": {
+          "acres": 0,
+          "yield_bu_ac": 187.4,
+          "yield_ml_bu_ac": 185.3
+        },
+        "17129": {
+          "acres": 0,
+          "yield_bu_ac": 188.4,
+          "yield_ml_bu_ac": 190.3
+        },
+        "17133": {
+          "acres": 0,
+          "yield_bu_ac": 178.4,
+          "yield_ml_bu_ac": 169.4
+        },
+        "17139": {
+          "acres": 0,
+          "yield_bu_ac": 194.1,
+          "yield_ml_bu_ac": 197.0
+        },
+        "17141": {
+          "acres": 0,
+          "yield_bu_ac": 193.7,
+          "yield_ml_bu_ac": 194.2
+        },
+        "17143": {
+          "acres": 0,
+          "yield_bu_ac": 191.1,
+          "yield_ml_bu_ac": 180.6
+        },
+        "17145": {
+          "acres": 0,
+          "yield_bu_ac": 185.2,
+          "yield_ml_bu_ac": 170.9
+        },
+        "17147": {
+          "acres": 0,
+          "yield_bu_ac": 197.6,
+          "yield_ml_bu_ac": 197.9
+        },
+        "17151": {
+          "acres": 0,
+          "yield_bu_ac": 187.3,
+          "yield_ml_bu_ac": 188.9
+        },
+        "17153": {
+          "acres": 0,
+          "yield_bu_ac": 185.9,
+          "yield_ml_bu_ac": 171.9
+        },
+        "17155": {
+          "acres": 0,
+          "yield_bu_ac": 196.8,
+          "yield_ml_bu_ac": 191.5
+        },
+        "17157": {
+          "acres": 0,
+          "yield_bu_ac": 183.7,
+          "yield_ml_bu_ac": 173.5
+        },
+        "17159": {
+          "acres": 0,
+          "yield_bu_ac": 184.6,
+          "yield_ml_bu_ac": 182.9
+        },
+        "17161": {
+          "acres": 0,
+          "yield_bu_ac": 183.1,
+          "yield_ml_bu_ac": 190.0
+        },
+        "17163": {
+          "acres": 0,
+          "yield_bu_ac": 185.5,
+          "yield_ml_bu_ac": 177.8
+        },
+        "17167": {
+          "acres": 0,
+          "yield_bu_ac": 193.1,
+          "yield_ml_bu_ac": 188.5
+        },
+        "17173": {
+          "acres": 0,
+          "yield_bu_ac": 192.5,
+          "yield_ml_bu_ac": 193.9
+        },
+        "17175": {
+          "acres": 0,
+          "yield_bu_ac": 190.8,
+          "yield_ml_bu_ac": 191.1
+        },
+        "17177": {
+          "acres": 0,
+          "yield_bu_ac": 186.0,
+          "yield_ml_bu_ac": 190.5
+        },
+        "17179": {
+          "acres": 0,
+          "yield_bu_ac": 192.7,
+          "yield_ml_bu_ac": 184.4
+        },
+        "17183": {
+          "acres": 0,
+          "yield_bu_ac": 193.4,
+          "yield_ml_bu_ac": 203.9
+        },
+        "17185": {
+          "acres": 0,
+          "yield_bu_ac": 186.9,
+          "yield_ml_bu_ac": 184.8
+        },
+        "17189": {
+          "acres": 0,
+          "yield_bu_ac": 184.5,
+          "yield_ml_bu_ac": 194.3
+        },
+        "17191": {
+          "acres": 0,
+          "yield_bu_ac": 185.2,
+          "yield_ml_bu_ac": 192.4
+        },
+        "17195": {
+          "acres": 0,
+          "yield_bu_ac": 191.1,
+          "yield_ml_bu_ac": 194.6
+        },
+        "17197": {
+          "acres": 0,
+          "yield_bu_ac": 184.6,
+          "yield_ml_bu_ac": 188.2
+        },
+        "17201": {
+          "acres": 0,
+          "yield_bu_ac": 183.7,
+          "yield_ml_bu_ac": 190.1
+        },
+        "17203": {
+          "acres": 0,
+          "yield_bu_ac": 195.4,
+          "yield_ml_bu_ac": 189.6
+        }
+      },
+      "indiana": {
+        "18001": {
+          "acres": 0,
+          "yield_bu_ac": 186.6,
+          "yield_ml_bu_ac": 184.6
+        },
+        "18003": {
+          "acres": 0,
+          "yield_bu_ac": 186.5,
+          "yield_ml_bu_ac": 196.4
+        },
+        "18005": {
+          "acres": 0,
+          "yield_bu_ac": 184.9,
+          "yield_ml_bu_ac": 169.9
+        },
+        "18007": {
+          "acres": 0,
+          "yield_bu_ac": 191.0,
+          "yield_ml_bu_ac": 186.7
+        },
+        "18009": {
+          "acres": 0,
+          "yield_bu_ac": 177.5,
+          "yield_ml_bu_ac": 185.2
+        },
+        "18011": {
+          "acres": 0,
+          "yield_bu_ac": 191.1,
+          "yield_ml_bu_ac": 184.3
+        },
+        "18015": {
+          "acres": 0,
+          "yield_bu_ac": 189.4,
+          "yield_ml_bu_ac": 182.7
+        },
+        "18017": {
+          "acres": 0,
+          "yield_bu_ac": 190.3,
+          "yield_ml_bu_ac": 186.5
+        },
+        "18021": {
+          "acres": 0,
+          "yield_bu_ac": 187.2,
+          "yield_ml_bu_ac": 181.4
+        },
+        "18023": {
+          "acres": 0,
+          "yield_bu_ac": 182.9,
+          "yield_ml_bu_ac": 187.9
+        },
+        "18027": {
+          "acres": 0,
+          "yield_bu_ac": 186.8,
+          "yield_ml_bu_ac": 180.8
+        },
+        "18031": {
+          "acres": 0,
+          "yield_bu_ac": 185.9,
+          "yield_ml_bu_ac": 182.6
+        },
+        "18033": {
+          "acres": 0,
+          "yield_bu_ac": 179.6,
+          "yield_ml_bu_ac": 176.0
+        },
+        "18035": {
+          "acres": 0,
+          "yield_bu_ac": 182.8,
+          "yield_ml_bu_ac": 179.7
+        },
+        "18037": {
+          "acres": 0,
+          "yield_bu_ac": 180.1,
+          "yield_ml_bu_ac": 179.9
+        },
+        "18041": {
+          "acres": 0,
+          "yield_bu_ac": 188.0,
+          "yield_ml_bu_ac": 175.5
+        },
+        "18047": {
+          "acres": 0,
+          "yield_bu_ac": 186.1,
+          "yield_ml_bu_ac": 177.5
+        },
+        "18049": {
+          "acres": 0,
+          "yield_bu_ac": 185.1,
+          "yield_ml_bu_ac": 169.7
+        },
+        "18051": {
+          "acres": 0,
+          "yield_bu_ac": 184.0,
+          "yield_ml_bu_ac": 182.6
+        },
+        "18053": {
+          "acres": 0,
+          "yield_bu_ac": 188.9,
+          "yield_ml_bu_ac": 185.9
+        },
+        "18055": {
+          "acres": 0,
+          "yield_bu_ac": 186.6,
+          "yield_ml_bu_ac": 179.8
+        },
+        "18057": {
+          "acres": 0,
+          "yield_bu_ac": 182.2,
+          "yield_ml_bu_ac": 177.4
+        },
+        "18059": {
+          "acres": 0,
+          "yield_bu_ac": 187.0,
+          "yield_ml_bu_ac": 182.6
+        },
+        "18061": {
+          "acres": 0,
+          "yield_bu_ac": 181.1,
+          "yield_ml_bu_ac": 171.3
+        },
+        "18063": {
+          "acres": 0,
+          "yield_bu_ac": 189.7,
+          "yield_ml_bu_ac": 178.2
+        },
+        "18065": {
+          "acres": 0,
+          "yield_bu_ac": 186.3,
+          "yield_ml_bu_ac": 161.8
+        },
+        "18067": {
+          "acres": 0,
+          "yield_bu_ac": 186.3,
+          "yield_ml_bu_ac": 185.7
+        },
+        "18073": {
+          "acres": 0,
+          "yield_bu_ac": 183.8,
+          "yield_ml_bu_ac": 179.4
+        },
+        "18075": {
+          "acres": 0,
+          "yield_bu_ac": 190.1,
+          "yield_ml_bu_ac": 182.8
+        },
+        "18081": {
+          "acres": 0,
+          "yield_bu_ac": 186.4,
+          "yield_ml_bu_ac": 172.6
+        },
+        "18085": {
+          "acres": 0,
+          "yield_bu_ac": 178.7,
+          "yield_ml_bu_ac": 172.1
+        },
+        "18087": {
+          "acres": 0,
+          "yield_bu_ac": 172.9,
+          "yield_ml_bu_ac": 151.0
+        },
+        "18089": {
+          "acres": 0,
+          "yield_bu_ac": 180.0,
+          "yield_ml_bu_ac": 171.0
+        },
+        "18091": {
+          "acres": 0,
+          "yield_bu_ac": 184.4,
+          "yield_ml_bu_ac": 166.2
+        },
+        "18095": {
+          "acres": 0,
+          "yield_bu_ac": 188.3,
+          "yield_ml_bu_ac": 175.6
+        },
+        "18097": {
+          "acres": 0,
+          "yield_bu_ac": 185.2,
+          "yield_ml_bu_ac": 169.3
+        },
+        "18099": {
+          "acres": 0,
+          "yield_bu_ac": 186.6,
+          "yield_ml_bu_ac": 165.7
+        },
+        "18103": {
+          "acres": 0,
+          "yield_bu_ac": 188.0,
+          "yield_ml_bu_ac": 182.1
+        },
+        "18107": {
+          "acres": 0,
+          "yield_bu_ac": 189.2,
+          "yield_ml_bu_ac": 177.1
+        },
+        "18109": {
+          "acres": 0,
+          "yield_bu_ac": 186.6,
+          "yield_ml_bu_ac": 175.5
+        },
+        "18111": {
+          "acres": 0,
+          "yield_bu_ac": 184.4,
+          "yield_ml_bu_ac": 182.8
+        },
+        "18113": {
+          "acres": 0,
+          "yield_bu_ac": 180.7,
+          "yield_ml_bu_ac": 171.4
+        },
+        "18123": {
+          "acres": 0,
+          "yield_bu_ac": 187.8,
+          "yield_ml_bu_ac": 174.5
+        },
+        "18129": {
+          "acres": 0,
+          "yield_bu_ac": 182.6,
+          "yield_ml_bu_ac": 178.9
+        },
+        "18135": {
+          "acres": 0,
+          "yield_bu_ac": 181.1,
+          "yield_ml_bu_ac": 191.2
+        },
+        "18139": {
+          "acres": 0,
+          "yield_bu_ac": 188.6,
+          "yield_ml_bu_ac": 185.7
+        },
+        "18141": {
+          "acres": 0,
+          "yield_bu_ac": 181.4,
+          "yield_ml_bu_ac": 174.9
+        },
+        "18145": {
+          "acres": 0,
+          "yield_bu_ac": 186.6,
+          "yield_ml_bu_ac": 178.3
+        },
+        "18147": {
+          "acres": 0,
+          "yield_bu_ac": 185.3,
+          "yield_ml_bu_ac": 187.6
+        },
+        "18151": {
+          "acres": 0,
+          "yield_bu_ac": 175.6,
+          "yield_ml_bu_ac": 160.9
+        },
+        "18153": {
+          "acres": 0,
+          "yield_bu_ac": 186.0,
+          "yield_ml_bu_ac": 170.6
+        },
+        "18157": {
+          "acres": 0,
+          "yield_bu_ac": 186.2,
+          "yield_ml_bu_ac": 183.0
+        },
+        "18159": {
+          "acres": 0,
+          "yield_bu_ac": 187.3,
+          "yield_ml_bu_ac": 192.6
+        },
+        "18161": {
+          "acres": 0,
+          "yield_bu_ac": 184.5,
+          "yield_ml_bu_ac": 181.6
+        },
+        "18171": {
+          "acres": 0,
+          "yield_bu_ac": 185.5,
+          "yield_ml_bu_ac": 186.3
+        },
+        "18175": {
+          "acres": 0,
+          "yield_bu_ac": 178.6,
+          "yield_ml_bu_ac": 168.1
+        },
+        "18177": {
+          "acres": 0,
+          "yield_bu_ac": 190.6,
+          "yield_ml_bu_ac": 167.6
+        },
+        "18179": {
+          "acres": 0,
+          "yield_bu_ac": 182.8,
+          "yield_ml_bu_ac": 182.6
+        },
+        "18181": {
+          "acres": 0,
+          "yield_bu_ac": 187.2,
+          "yield_ml_bu_ac": 191.6
+        },
+        "18183": {
+          "acres": 0,
+          "yield_bu_ac": 186.8,
+          "yield_ml_bu_ac": 179.6
+        }
+      },
+      "minnesota": {
+        "27001": {
+          "acres": 0,
+          "yield_bu_ac": 154.0,
+          "yield_ml_bu_ac": 145.3
+        },
+        "27003": {
+          "acres": 0,
+          "yield_bu_ac": 149.8,
+          "yield_ml_bu_ac": 154.5
+        },
+        "27005": {
+          "acres": 0,
+          "yield_bu_ac": 154.0,
+          "yield_ml_bu_ac": 154.7
+        },
+        "27009": {
+          "acres": 0,
+          "yield_bu_ac": 153.1,
+          "yield_ml_bu_ac": 152.6
+        },
+        "27011": {
+          "acres": 0,
+          "yield_bu_ac": 174.5,
+          "yield_ml_bu_ac": 185.1
+        },
+        "27013": {
+          "acres": 0,
+          "yield_bu_ac": 191.3,
+          "yield_ml_bu_ac": 197.1
+        },
+        "27015": {
+          "acres": 0,
+          "yield_bu_ac": 187.7,
+          "yield_ml_bu_ac": 187.6
+        },
+        "27017": {
+          "acres": 0,
+          "yield_bu_ac": 155.3,
+          "yield_ml_bu_ac": 146.6
+        },
+        "27019": {
+          "acres": 0,
+          "yield_bu_ac": 180.2,
+          "yield_ml_bu_ac": 179.4
+        },
+        "27023": {
+          "acres": 0,
+          "yield_bu_ac": 183.7,
+          "yield_ml_bu_ac": 192.3
+        },
+        "27027": {
+          "acres": 0,
+          "yield_bu_ac": 154.4,
+          "yield_ml_bu_ac": 169.4
+        },
+        "27029": {
+          "acres": 0,
+          "yield_bu_ac": 156.5,
+          "yield_ml_bu_ac": 148.6
+        },
+        "27033": {
+          "acres": 0,
+          "yield_bu_ac": 179.8,
+          "yield_ml_bu_ac": 189.6
+        },
+        "27035": {
+          "acres": 0,
+          "yield_bu_ac": 147.4,
+          "yield_ml_bu_ac": 141.1
+        },
+        "27037": {
+          "acres": 0,
+          "yield_bu_ac": 179.2,
+          "yield_ml_bu_ac": 175.2
+        },
+        "27039": {
+          "acres": 0,
+          "yield_bu_ac": 182.9,
+          "yield_ml_bu_ac": 195.5
+        },
+        "27041": {
+          "acres": 0,
+          "yield_bu_ac": 167.1,
+          "yield_ml_bu_ac": 165.4
+        },
+        "27043": {
+          "acres": 0,
+          "yield_bu_ac": 195.1,
+          "yield_ml_bu_ac": 199.5
+        },
+        "27045": {
+          "acres": 0,
+          "yield_bu_ac": 186.8,
+          "yield_ml_bu_ac": 187.8
+        },
+        "27047": {
+          "acres": 0,
+          "yield_bu_ac": 191.6,
+          "yield_ml_bu_ac": 182.1
+        },
+        "27049": {
+          "acres": 0,
+          "yield_bu_ac": 180.7,
+          "yield_ml_bu_ac": 185.4
+        },
+        "27051": {
+          "acres": 0,
+          "yield_bu_ac": 160.3,
+          "yield_ml_bu_ac": 180.0
+        },
+        "27055": {
+          "acres": 0,
+          "yield_bu_ac": 185.2,
+          "yield_ml_bu_ac": 187.0
+        },
+        "27057": {
+          "acres": 0,
+          "yield_bu_ac": 143.6,
+          "yield_ml_bu_ac": 143.6
+        },
+        "27059": {
+          "acres": 0,
+          "yield_bu_ac": 159.5,
+          "yield_ml_bu_ac": 152.5
+        },
+        "27063": {
+          "acres": 0,
+          "yield_bu_ac": 176.6,
+          "yield_ml_bu_ac": 182.2
+        },
+        "27065": {
+          "acres": 0,
+          "yield_bu_ac": 166.4,
+          "yield_ml_bu_ac": 172.1
+        },
+        "27067": {
+          "acres": 0,
+          "yield_bu_ac": 181.6,
+          "yield_ml_bu_ac": 187.3
+        },
+        "27073": {
+          "acres": 0,
+          "yield_bu_ac": 177.8,
+          "yield_ml_bu_ac": 180.8
+        },
+        "27079": {
+          "acres": 0,
+          "yield_bu_ac": 185.1,
+          "yield_ml_bu_ac": 188.4
+        },
+        "27085": {
+          "acres": 0,
+          "yield_bu_ac": 185.9,
+          "yield_ml_bu_ac": 182.8
+        },
+        "27087": {
+          "acres": 0,
+          "yield_bu_ac": 153.0,
+          "yield_ml_bu_ac": 157.5
+        },
+        "27089": {
+          "acres": 0,
+          "yield_bu_ac": 150.6,
+          "yield_ml_bu_ac": 168.6
+        },
+        "27093": {
+          "acres": 0,
+          "yield_bu_ac": 177.4,
+          "yield_ml_bu_ac": 172.1
+        },
+        "27095": {
+          "acres": 0,
+          "yield_bu_ac": 164.2,
+          "yield_ml_bu_ac": 163.6
+        },
+        "27097": {
+          "acres": 0,
+          "yield_bu_ac": 144.6,
+          "yield_ml_bu_ac": 140.1
+        },
+        "27099": {
+          "acres": 0,
+          "yield_bu_ac": 189.8,
+          "yield_ml_bu_ac": 180.5
+        },
+        "27103": {
+          "acres": 0,
+          "yield_bu_ac": 187.9,
+          "yield_ml_bu_ac": 193.7
+        },
+        "27107": {
+          "acres": 0,
+          "yield_bu_ac": 147.8,
+          "yield_ml_bu_ac": 173.3
+        },
+        "27109": {
+          "acres": 0,
+          "yield_bu_ac": 181.3,
+          "yield_ml_bu_ac": 185.6
+        },
+        "27111": {
+          "acres": 0,
+          "yield_bu_ac": 159.2,
+          "yield_ml_bu_ac": 158.6
+        },
+        "27113": {
+          "acres": 0,
+          "yield_bu_ac": 146.5,
+          "yield_ml_bu_ac": 147.7
+        },
+        "27115": {
+          "acres": 0,
+          "yield_bu_ac": 160.5,
+          "yield_ml_bu_ac": 148.6
+        },
+        "27117": {
+          "acres": 0,
+          "yield_bu_ac": 170.5,
+          "yield_ml_bu_ac": 178.3
+        },
+        "27119": {
+          "acres": 0,
+          "yield_bu_ac": 153.4,
+          "yield_ml_bu_ac": 169.6
+        },
+        "27125": {
+          "acres": 0,
+          "yield_bu_ac": 152.5,
+          "yield_ml_bu_ac": 145.6
+        },
+        "27129": {
+          "acres": 0,
+          "yield_bu_ac": 182.6,
+          "yield_ml_bu_ac": 191.4
+        },
+        "27131": {
+          "acres": 0,
+          "yield_bu_ac": 182.1,
+          "yield_ml_bu_ac": 178.8
+        },
+        "27133": {
+          "acres": 0,
+          "yield_bu_ac": 168.5,
+          "yield_ml_bu_ac": 183.7
+        },
+        "27139": {
+          "acres": 0,
+          "yield_bu_ac": 181.3,
+          "yield_ml_bu_ac": 184.4
+        },
+        "27141": {
+          "acres": 0,
+          "yield_bu_ac": 132.3,
+          "yield_ml_bu_ac": 147.8
+        },
+        "27143": {
+          "acres": 0,
+          "yield_bu_ac": 184.9,
+          "yield_ml_bu_ac": 181.3
+        },
+        "27145": {
+          "acres": 0,
+          "yield_bu_ac": 169.2,
+          "yield_ml_bu_ac": 163.6
+        },
+        "27147": {
+          "acres": 0,
+          "yield_bu_ac": 186.7,
+          "yield_ml_bu_ac": 179.5
+        },
+        "27149": {
+          "acres": 0,
+          "yield_bu_ac": 173.8,
+          "yield_ml_bu_ac": 187.8
+        },
+        "27151": {
+          "acres": 0,
+          "yield_bu_ac": 178.6,
+          "yield_ml_bu_ac": 179.4
+        },
+        "27155": {
+          "acres": 0,
+          "yield_bu_ac": 167.3,
+          "yield_ml_bu_ac": 185.5
+        },
+        "27157": {
+          "acres": 0,
+          "yield_bu_ac": 183.0,
+          "yield_ml_bu_ac": 186.9
+        },
+        "27159": {
+          "acres": 0,
+          "yield_bu_ac": 143.1,
+          "yield_ml_bu_ac": 143.7
+        },
+        "27161": {
+          "acres": 0,
+          "yield_bu_ac": 186.8,
+          "yield_ml_bu_ac": 187.7
+        },
+        "27163": {
+          "acres": 0,
+          "yield_bu_ac": 172.7,
+          "yield_ml_bu_ac": 161.2
+        },
+        "27165": {
+          "acres": 0,
+          "yield_bu_ac": 189.4,
+          "yield_ml_bu_ac": 194.2
+        },
+        "27167": {
+          "acres": 0,
+          "yield_bu_ac": 157.6,
+          "yield_ml_bu_ac": 178.1
+        },
+        "27169": {
+          "acres": 0,
+          "yield_bu_ac": 182.1,
+          "yield_ml_bu_ac": 178.7
+        },
+        "27171": {
+          "acres": 0,
+          "yield_bu_ac": 167.0,
+          "yield_ml_bu_ac": 162.6
+        }
+      },
+      "missouri": {
+        "29005": {
+          "acres": 0,
+          "yield_bu_ac": 182.8,
+          "yield_ml_bu_ac": 183.6
+        },
+        "29007": {
+          "acres": 0,
+          "yield_bu_ac": 189.5,
+          "yield_ml_bu_ac": 176.3
+        },
+        "29011": {
+          "acres": 0,
+          "yield_bu_ac": 168.2,
+          "yield_ml_bu_ac": 152.2
+        },
+        "29013": {
+          "acres": 0,
+          "yield_bu_ac": 186.3,
+          "yield_ml_bu_ac": 169.6
+        },
+        "29019": {
+          "acres": 0,
+          "yield_bu_ac": 189.5,
+          "yield_ml_bu_ac": 166.7
+        },
+        "29025": {
+          "acres": 0,
+          "yield_bu_ac": 184.2,
+          "yield_ml_bu_ac": 179.6
+        },
+        "29031": {
+          "acres": 0,
+          "yield_bu_ac": 187.3,
+          "yield_ml_bu_ac": 175.2
+        },
+        "29033": {
+          "acres": 0,
+          "yield_bu_ac": 189.7,
+          "yield_ml_bu_ac": 183.3
+        },
+        "29037": {
+          "acres": 0,
+          "yield_bu_ac": 197.6,
+          "yield_ml_bu_ac": 181.7
+        },
+        "29041": {
+          "acres": 0,
+          "yield_bu_ac": 188.0,
+          "yield_ml_bu_ac": 183.9
+        },
+        "29045": {
+          "acres": 0,
+          "yield_bu_ac": 187.2,
+          "yield_ml_bu_ac": 175.8
+        },
+        "29049": {
+          "acres": 0,
+          "yield_bu_ac": 184.2,
+          "yield_ml_bu_ac": 177.9
+        },
+        "29057": {
+          "acres": 0,
+          "yield_bu_ac": 169.6,
+          "yield_ml_bu_ac": 151.6
+        },
+        "29069": {
+          "acres": 0,
+          "yield_bu_ac": 179.9,
+          "yield_ml_bu_ac": 166.3
+        },
+        "29071": {
+          "acres": 0,
+          "yield_bu_ac": 185.5,
+          "yield_ml_bu_ac": 167.7
+        },
+        "29073": {
+          "acres": 0,
+          "yield_bu_ac": 186.9,
+          "yield_ml_bu_ac": 161.2
+        },
+        "29081": {
+          "acres": 0,
+          "yield_bu_ac": 179.6,
+          "yield_ml_bu_ac": 168.4
+        },
+        "29091": {
+          "acres": 0,
+          "yield_bu_ac": 176.9,
+          "yield_ml_bu_ac": 147.1
+        },
+        "29097": {
+          "acres": 0,
+          "yield_bu_ac": 162.0,
+          "yield_ml_bu_ac": 144.3
+        },
+        "29107": {
+          "acres": 0,
+          "yield_bu_ac": 199.4,
+          "yield_ml_bu_ac": 178.2
+        },
+        "29111": {
+          "acres": 0,
+          "yield_bu_ac": 183.6,
+          "yield_ml_bu_ac": 176.2
+        },
+        "29113": {
+          "acres": 0,
+          "yield_bu_ac": 186.6,
+          "yield_ml_bu_ac": 173.9
+        },
+        "29117": {
+          "acres": 0,
+          "yield_bu_ac": 183.4,
+          "yield_ml_bu_ac": 183.8
+        },
+        "29127": {
+          "acres": 0,
+          "yield_bu_ac": 189.9,
+          "yield_ml_bu_ac": 176.5
+        },
+        "29131": {
+          "acres": 0,
+          "yield_bu_ac": 179.8,
+          "yield_ml_bu_ac": 142.1
+        },
+        "29133": {
+          "acres": 0,
+          "yield_bu_ac": 194.9,
+          "yield_ml_bu_ac": 174.6
+        },
+        "29139": {
+          "acres": 0,
+          "yield_bu_ac": 191.5,
+          "yield_ml_bu_ac": 163.2
+        },
+        "29143": {
+          "acres": 0,
+          "yield_bu_ac": 183.9,
+          "yield_ml_bu_ac": 159.4
+        },
+        "29145": {
+          "acres": 0,
+          "yield_bu_ac": 159.0,
+          "yield_ml_bu_ac": 136.5
+        },
+        "29151": {
+          "acres": 0,
+          "yield_bu_ac": 183.0,
+          "yield_ml_bu_ac": 161.8
+        },
+        "29159": {
+          "acres": 0,
+          "yield_bu_ac": 189.6,
+          "yield_ml_bu_ac": 165.8
+        },
+        "29163": {
+          "acres": 0,
+          "yield_bu_ac": 185.9,
+          "yield_ml_bu_ac": 170.6
+        },
+        "29165": {
+          "acres": 0,
+          "yield_bu_ac": 186.5,
+          "yield_ml_bu_ac": 180.0
+        },
+        "29173": {
+          "acres": 0,
+          "yield_bu_ac": 186.6,
+          "yield_ml_bu_ac": 173.8
+        },
+        "29175": {
+          "acres": 0,
+          "yield_bu_ac": 190.8,
+          "yield_ml_bu_ac": 179.6
+        },
+        "29177": {
+          "acres": 0,
+          "yield_bu_ac": 190.9,
+          "yield_ml_bu_ac": 182.6
+        },
+        "29185": {
+          "acres": 0,
+          "yield_bu_ac": 180.8,
+          "yield_ml_bu_ac": 147.9
+        },
+        "29186": {
+          "acres": 0,
+          "yield_bu_ac": 191.0,
+          "yield_ml_bu_ac": 161.5
+        },
+        "29195": {
+          "acres": 0,
+          "yield_bu_ac": 191.7,
+          "yield_ml_bu_ac": 178.2
+        },
+        "29205": {
+          "acres": 0,
+          "yield_bu_ac": 190.5,
+          "yield_ml_bu_ac": 174.8
+        },
+        "29207": {
+          "acres": 0,
+          "yield_bu_ac": 183.6,
+          "yield_ml_bu_ac": 166.7
+        },
+        "29211": {
+          "acres": 0,
+          "yield_bu_ac": 186.4,
+          "yield_ml_bu_ac": 166.5
+        },
+        "29219": {
+          "acres": 0,
+          "yield_bu_ac": 188.1,
+          "yield_ml_bu_ac": 173.9
+        },
+        "29227": {
+          "acres": 0,
+          "yield_bu_ac": 184.1,
+          "yield_ml_bu_ac": 175.7
+        }
+      },
+      "wisconsin": {
+        "55001": {
+          "acres": 0,
+          "yield_bu_ac": 163.6,
+          "yield_ml_bu_ac": 168.1
+        },
+        "55005": {
+          "acres": 0,
+          "yield_bu_ac": 148.7,
+          "yield_ml_bu_ac": 151.8
+        },
+        "55009": {
+          "acres": 0,
+          "yield_bu_ac": 173.8,
+          "yield_ml_bu_ac": 179.6
+        },
+        "55011": {
+          "acres": 0,
+          "yield_bu_ac": 172.6,
+          "yield_ml_bu_ac": 171.8
+        },
+        "55013": {
+          "acres": 0,
+          "yield_bu_ac": 146.0,
+          "yield_ml_bu_ac": 139.2
+        },
+        "55015": {
+          "acres": 0,
+          "yield_bu_ac": 168.1,
+          "yield_ml_bu_ac": 162.0
+        },
+        "55017": {
+          "acres": 0,
+          "yield_bu_ac": 156.2,
+          "yield_ml_bu_ac": 159.0
+        },
+        "55019": {
+          "acres": 0,
+          "yield_bu_ac": 166.6,
+          "yield_ml_bu_ac": 160.4
+        },
+        "55021": {
+          "acres": 0,
+          "yield_bu_ac": 176.8,
+          "yield_ml_bu_ac": 184.7
+        },
+        "55023": {
+          "acres": 0,
+          "yield_bu_ac": 182.8,
+          "yield_ml_bu_ac": 179.5
+        },
+        "55025": {
+          "acres": 0,
+          "yield_bu_ac": 178.5,
+          "yield_ml_bu_ac": 180.8
+        },
+        "55027": {
+          "acres": 0,
+          "yield_bu_ac": 175.4,
+          "yield_ml_bu_ac": 170.3
+        },
+        "55029": {
+          "acres": 0,
+          "yield_bu_ac": 156.2,
+          "yield_ml_bu_ac": 173.2
+        },
+        "55033": {
+          "acres": 0,
+          "yield_bu_ac": 156.9,
+          "yield_ml_bu_ac": 156.5
+        },
+        "55035": {
+          "acres": 0,
+          "yield_bu_ac": 161.5,
+          "yield_ml_bu_ac": 159.0
+        },
+        "55039": {
+          "acres": 0,
+          "yield_bu_ac": 169.9,
+          "yield_ml_bu_ac": 175.0
+        },
+        "55041": {
+          "acres": 0,
+          "yield_bu_ac": 148.5,
+          "yield_ml_bu_ac": 138.0
+        },
+        "55043": {
+          "acres": 0,
+          "yield_bu_ac": 184.1,
+          "yield_ml_bu_ac": 191.0
+        },
+        "55045": {
+          "acres": 0,
+          "yield_bu_ac": 181.9,
+          "yield_ml_bu_ac": 189.7
+        },
+        "55047": {
+          "acres": 0,
+          "yield_bu_ac": 173.9,
+          "yield_ml_bu_ac": 181.8
+        },
+        "55049": {
+          "acres": 0,
+          "yield_bu_ac": 179.7,
+          "yield_ml_bu_ac": 187.4
+        },
+        "55053": {
+          "acres": 0,
+          "yield_bu_ac": 172.5,
+          "yield_ml_bu_ac": 168.5
+        },
+        "55055": {
+          "acres": 0,
+          "yield_bu_ac": 175.6,
+          "yield_ml_bu_ac": 183.3
+        },
+        "55057": {
+          "acres": 0,
+          "yield_bu_ac": 173.5,
+          "yield_ml_bu_ac": 171.7
+        },
+        "55059": {
+          "acres": 0,
+          "yield_bu_ac": 178.4,
+          "yield_ml_bu_ac": 189.9
+        },
+        "55061": {
+          "acres": 0,
+          "yield_bu_ac": 156.9,
+          "yield_ml_bu_ac": 166.6
+        },
+        "55063": {
+          "acres": 0,
+          "yield_bu_ac": 177.9,
+          "yield_ml_bu_ac": 183.4
+        },
+        "55065": {
+          "acres": 0,
+          "yield_bu_ac": 181.6,
+          "yield_ml_bu_ac": 189.9
+        },
+        "55067": {
+          "acres": 0,
+          "yield_bu_ac": 159.3,
+          "yield_ml_bu_ac": 145.0
+        },
+        "55069": {
+          "acres": 0,
+          "yield_bu_ac": 154.5,
+          "yield_ml_bu_ac": 143.5
+        },
+        "55071": {
+          "acres": 0,
+          "yield_bu_ac": 155.1,
+          "yield_ml_bu_ac": 164.0
+        },
+        "55073": {
+          "acres": 0,
+          "yield_bu_ac": 153.5,
+          "yield_ml_bu_ac": 139.8
+        },
+        "55075": {
+          "acres": 0,
+          "yield_bu_ac": 165.2,
+          "yield_ml_bu_ac": 179.0
+        },
+        "55077": {
+          "acres": 0,
+          "yield_bu_ac": 178.2,
+          "yield_ml_bu_ac": 178.1
+        },
+        "55081": {
+          "acres": 0,
+          "yield_bu_ac": 174.3,
+          "yield_ml_bu_ac": 171.9
+        },
+        "55083": {
+          "acres": 0,
+          "yield_bu_ac": 171.9,
+          "yield_ml_bu_ac": 176.8
+        },
+        "55087": {
+          "acres": 0,
+          "yield_bu_ac": 176.2,
+          "yield_ml_bu_ac": 184.6
+        },
+        "55089": {
+          "acres": 0,
+          "yield_bu_ac": 169.8,
+          "yield_ml_bu_ac": 179.1
+        },
+        "55091": {
+          "acres": 0,
+          "yield_bu_ac": 166.2,
+          "yield_ml_bu_ac": 168.2
+        },
+        "55093": {
+          "acres": 0,
+          "yield_bu_ac": 168.5,
+          "yield_ml_bu_ac": 177.3
+        },
+        "55095": {
+          "acres": 0,
+          "yield_bu_ac": 160.0,
+          "yield_ml_bu_ac": 158.8
+        },
+        "55097": {
+          "acres": 0,
+          "yield_bu_ac": 170.2,
+          "yield_ml_bu_ac": 153.2
+        },
+        "55099": {
+          "acres": 0,
+          "yield_bu_ac": 139.9,
+          "yield_ml_bu_ac": 133.7
+        },
+        "55101": {
+          "acres": 0,
+          "yield_bu_ac": 178.0,
+          "yield_ml_bu_ac": 193.1
+        },
+        "55103": {
+          "acres": 0,
+          "yield_bu_ac": 177.8,
+          "yield_ml_bu_ac": 176.3
+        },
+        "55105": {
+          "acres": 0,
+          "yield_bu_ac": 180.9,
+          "yield_ml_bu_ac": 186.1
+        },
+        "55107": {
+          "acres": 0,
+          "yield_bu_ac": 146.4,
+          "yield_ml_bu_ac": 152.2
+        },
+        "55109": {
+          "acres": 0,
+          "yield_bu_ac": 157.7,
+          "yield_ml_bu_ac": 158.2
+        },
+        "55111": {
+          "acres": 0,
+          "yield_bu_ac": 177.4,
+          "yield_ml_bu_ac": 174.3
+        },
+        "55115": {
+          "acres": 0,
+          "yield_bu_ac": 171.5,
+          "yield_ml_bu_ac": 170.3
+        },
+        "55117": {
+          "acres": 0,
+          "yield_bu_ac": 164.8,
+          "yield_ml_bu_ac": 165.6
+        },
+        "55119": {
+          "acres": 0,
+          "yield_bu_ac": 152.7,
+          "yield_ml_bu_ac": 150.6
+        },
+        "55121": {
+          "acres": 0,
+          "yield_bu_ac": 174.5,
+          "yield_ml_bu_ac": 163.4
+        },
+        "55123": {
+          "acres": 0,
+          "yield_bu_ac": 177.6,
+          "yield_ml_bu_ac": 179.4
+        },
+        "55127": {
+          "acres": 0,
+          "yield_bu_ac": 177.4,
+          "yield_ml_bu_ac": 188.5
+        },
+        "55129": {
+          "acres": 0,
+          "yield_bu_ac": 137.8,
+          "yield_ml_bu_ac": 136.1
+        },
+        "55131": {
+          "acres": 0,
+          "yield_bu_ac": 170.4,
+          "yield_ml_bu_ac": 167.4
+        },
+        "55133": {
+          "acres": 0,
+          "yield_bu_ac": 172.8,
+          "yield_ml_bu_ac": 180.8
+        },
+        "55135": {
+          "acres": 0,
+          "yield_bu_ac": 175.2,
+          "yield_ml_bu_ac": 158.6
+        },
+        "55137": {
+          "acres": 0,
+          "yield_bu_ac": 177.6,
+          "yield_ml_bu_ac": 172.1
+        },
+        "55139": {
+          "acres": 0,
+          "yield_bu_ac": 177.3,
+          "yield_ml_bu_ac": 179.8
+        },
+        "55141": {
+          "acres": 0,
+          "yield_bu_ac": 171.1,
+          "yield_ml_bu_ac": 158.0
+        }
+      }
+    },
+    "normal": {
+      "illinois": {
+        "17001": {
+          "acres": 0,
+          "yield_bu_ac": 187.4,
+          "yield_ml_bu_ac": 182.8
+        },
+        "17005": {
+          "acres": 0,
+          "yield_bu_ac": 192.0,
+          "yield_ml_bu_ac": 183.3
+        },
+        "17007": {
+          "acres": 0,
+          "yield_bu_ac": 184.3,
+          "yield_ml_bu_ac": 183.8
+        },
+        "17011": {
+          "acres": 0,
+          "yield_bu_ac": 193.9,
+          "yield_ml_bu_ac": 193.6
+        },
+        "17013": {
+          "acres": 0,
+          "yield_bu_ac": 185.5,
+          "yield_ml_bu_ac": 189.7
+        },
+        "17015": {
+          "acres": 0,
+          "yield_bu_ac": 188.9,
+          "yield_ml_bu_ac": 189.0
+        },
+        "17023": {
+          "acres": 0,
+          "yield_bu_ac": 190.9,
+          "yield_ml_bu_ac": 177.1
+        },
+        "17025": {
+          "acres": 0,
+          "yield_bu_ac": 185.1,
+          "yield_ml_bu_ac": 179.8
+        },
+        "17029": {
+          "acres": 0,
+          "yield_bu_ac": 192.9,
+          "yield_ml_bu_ac": 181.0
+        },
+        "17033": {
+          "acres": 0,
+          "yield_bu_ac": 187.4,
+          "yield_ml_bu_ac": 171.6
+        },
+        "17037": {
+          "acres": 0,
+          "yield_bu_ac": 196.3,
+          "yield_ml_bu_ac": 200.8
+        },
+        "17041": {
+          "acres": 0,
+          "yield_bu_ac": 193.5,
+          "yield_ml_bu_ac": 182.6
+        },
+        "17049": {
+          "acres": 0,
+          "yield_bu_ac": 189.5,
+          "yield_ml_bu_ac": 180.7
+        },
+        "17055": {
+          "acres": 0,
+          "yield_bu_ac": 182.8,
+          "yield_ml_bu_ac": 177.2
+        },
+        "17057": {
+          "acres": 0,
+          "yield_bu_ac": 190.6,
+          "yield_ml_bu_ac": 177.8
+        },
+        "17061": {
+          "acres": 0,
+          "yield_bu_ac": 184.9,
+          "yield_ml_bu_ac": 186.1
+        },
+        "17071": {
+          "acres": 0,
+          "yield_bu_ac": 194.8,
+          "yield_ml_bu_ac": 190.2
+        },
+        "17077": {
+          "acres": 0,
+          "yield_bu_ac": 179.2,
+          "yield_ml_bu_ac": 169.1
+        },
+        "17079": {
+          "acres": 0,
+          "yield_bu_ac": 188.7,
+          "yield_ml_bu_ac": 177.4
+        },
+        "17081": {
+          "acres": 0,
+          "yield_bu_ac": 181.4,
+          "yield_ml_bu_ac": 173.5
+        },
+        "17085": {
+          "acres": 0,
+          "yield_bu_ac": 182.0,
+          "yield_ml_bu_ac": 189.9
+        },
+        "17087": {
+          "acres": 0,
+          "yield_bu_ac": 186.5,
+          "yield_ml_bu_ac": 170.6
+        },
+        "17095": {
+          "acres": 0,
+          "yield_bu_ac": 191.9,
+          "yield_ml_bu_ac": 185.6
+        },
+        "17097": {
+          "acres": 0,
+          "yield_bu_ac": 179.5,
+          "yield_ml_bu_ac": 187.4
+        },
+        "17099": {
+          "acres": 0,
+          "yield_bu_ac": 196.2,
+          "yield_ml_bu_ac": 197.7
+        },
+        "17101": {
+          "acres": 0,
+          "yield_bu_ac": 189.7,
+          "yield_ml_bu_ac": 173.8
+        },
+        "17103": {
+          "acres": 0,
+          "yield_bu_ac": 194.1,
+          "yield_ml_bu_ac": 188.8
+        },
+        "17105": {
+          "acres": 0,
+          "yield_bu_ac": 196.4,
+          "yield_ml_bu_ac": 199.6
+        },
+        "17111": {
+          "acres": 0,
+          "yield_bu_ac": 189.4,
+          "yield_ml_bu_ac": 180.3
+        },
+        "17113": {
+          "acres": 0,
+          "yield_bu_ac": 195.9,
+          "yield_ml_bu_ac": 188.4
+        },
+        "17115": {
+          "acres": 0,
+          "yield_bu_ac": 194.3,
+          "yield_ml_bu_ac": 184.3
+        },
+        "17117": {
+          "acres": 0,
+          "yield_bu_ac": 185.5,
+          "yield_ml_bu_ac": 183.4
+        },
+        "17119": {
+          "acres": 0,
+          "yield_bu_ac": 184.0,
+          "yield_ml_bu_ac": 184.0
+        },
+        "17121": {
+          "acres": 0,
+          "yield_bu_ac": 185.1,
+          "yield_ml_bu_ac": 177.7
+        },
+        "17123": {
+          "acres": 0,
+          "yield_bu_ac": 196.3,
+          "yield_ml_bu_ac": 194.0
+        },
+        "17125": {
+          "acres": 0,
+          "yield_bu_ac": 185.5,
+          "yield_ml_bu_ac": 170.6
+        },
+        "17127": {
+          "acres": 0,
+          "yield_bu_ac": 188.0,
+          "yield_ml_bu_ac": 175.7
+        },
+        "17129": {
+          "acres": 0,
+          "yield_bu_ac": 191.7,
+          "yield_ml_bu_ac": 191.1
+        },
+        "17133": {
+          "acres": 0,
+          "yield_bu_ac": 179.0,
+          "yield_ml_bu_ac": 171.8
+        },
+        "17139": {
+          "acres": 0,
+          "yield_bu_ac": 196.4,
+          "yield_ml_bu_ac": 186.5
+        },
+        "17141": {
+          "acres": 0,
+          "yield_bu_ac": 193.4,
+          "yield_ml_bu_ac": 195.0
+        },
+        "17143": {
+          "acres": 0,
+          "yield_bu_ac": 194.2,
+          "yield_ml_bu_ac": 184.3
+        },
+        "17145": {
+          "acres": 0,
+          "yield_bu_ac": 186.5,
+          "yield_ml_bu_ac": 175.4
+        },
+        "17147": {
+          "acres": 0,
+          "yield_bu_ac": 200.0,
+          "yield_ml_bu_ac": 190.0
+        },
+        "17151": {
+          "acres": 0,
+          "yield_bu_ac": 187.9,
+          "yield_ml_bu_ac": 177.5
+        },
+        "17153": {
+          "acres": 0,
+          "yield_bu_ac": 186.2,
+          "yield_ml_bu_ac": 173.7
+        },
+        "17155": {
+          "acres": 0,
+          "yield_bu_ac": 194.2,
+          "yield_ml_bu_ac": 191.5
+        },
+        "17157": {
+          "acres": 0,
+          "yield_bu_ac": 184.4,
+          "yield_ml_bu_ac": 175.8
+        },
+        "17159": {
+          "acres": 0,
+          "yield_bu_ac": 185.8,
+          "yield_ml_bu_ac": 179.1
+        },
+        "17161": {
+          "acres": 0,
+          "yield_bu_ac": 186.2,
+          "yield_ml_bu_ac": 190.5
+        },
+        "17163": {
+          "acres": 0,
+          "yield_bu_ac": 186.6,
+          "yield_ml_bu_ac": 180.1
+        },
+        "17167": {
+          "acres": 0,
+          "yield_bu_ac": 193.5,
+          "yield_ml_bu_ac": 191.5
+        },
+        "17173": {
+          "acres": 0,
+          "yield_bu_ac": 193.4,
+          "yield_ml_bu_ac": 177.9
+        },
+        "17175": {
+          "acres": 0,
+          "yield_bu_ac": 190.7,
+          "yield_ml_bu_ac": 193.2
+        },
+        "17177": {
+          "acres": 0,
+          "yield_bu_ac": 184.6,
+          "yield_ml_bu_ac": 190.6
+        },
+        "17179": {
+          "acres": 0,
+          "yield_bu_ac": 195.9,
+          "yield_ml_bu_ac": 187.1
+        },
+        "17183": {
+          "acres": 0,
+          "yield_bu_ac": 194.9,
+          "yield_ml_bu_ac": 191.4
+        },
+        "17185": {
+          "acres": 0,
+          "yield_bu_ac": 188.7,
+          "yield_ml_bu_ac": 185.2
+        },
+        "17189": {
+          "acres": 0,
+          "yield_bu_ac": 185.0,
+          "yield_ml_bu_ac": 183.6
+        },
+        "17191": {
+          "acres": 0,
+          "yield_bu_ac": 186.0,
+          "yield_ml_bu_ac": 181.3
+        },
+        "17195": {
+          "acres": 0,
+          "yield_bu_ac": 192.3,
+          "yield_ml_bu_ac": 194.0
+        },
+        "17197": {
+          "acres": 0,
+          "yield_bu_ac": 187.6,
+          "yield_ml_bu_ac": 190.9
+        },
+        "17201": {
+          "acres": 0,
+          "yield_bu_ac": 185.0,
+          "yield_ml_bu_ac": 189.9
+        },
+        "17203": {
+          "acres": 0,
+          "yield_bu_ac": 198.8,
+          "yield_ml_bu_ac": 191.0
+        }
+      },
+      "indiana": {
+        "18001": {
+          "acres": 0,
+          "yield_bu_ac": 191.3,
+          "yield_ml_bu_ac": 186.5
+        },
+        "18003": {
+          "acres": 0,
+          "yield_bu_ac": 188.8,
+          "yield_ml_bu_ac": 197.3
+        },
+        "18005": {
+          "acres": 0,
+          "yield_bu_ac": 185.6,
+          "yield_ml_bu_ac": 177.7
+        },
+        "18007": {
+          "acres": 0,
+          "yield_bu_ac": 191.8,
+          "yield_ml_bu_ac": 189.8
+        },
+        "18009": {
+          "acres": 0,
+          "yield_bu_ac": 180.6,
+          "yield_ml_bu_ac": 185.0
+        },
+        "18011": {
+          "acres": 0,
+          "yield_bu_ac": 192.5,
+          "yield_ml_bu_ac": 185.6
+        },
+        "18015": {
+          "acres": 0,
+          "yield_bu_ac": 190.2,
+          "yield_ml_bu_ac": 186.2
+        },
+        "18017": {
+          "acres": 0,
+          "yield_bu_ac": 192.6,
+          "yield_ml_bu_ac": 188.7
+        },
+        "18021": {
+          "acres": 0,
+          "yield_bu_ac": 189.1,
+          "yield_ml_bu_ac": 177.3
+        },
+        "18023": {
+          "acres": 0,
+          "yield_bu_ac": 186.9,
+          "yield_ml_bu_ac": 189.6
+        },
+        "18027": {
+          "acres": 0,
+          "yield_bu_ac": 190.0,
+          "yield_ml_bu_ac": 182.4
+        },
+        "18031": {
+          "acres": 0,
+          "yield_bu_ac": 188.7,
+          "yield_ml_bu_ac": 176.3
+        },
+        "18033": {
+          "acres": 0,
+          "yield_bu_ac": 182.7,
+          "yield_ml_bu_ac": 177.0
+        },
+        "18035": {
+          "acres": 0,
+          "yield_bu_ac": 189.6,
+          "yield_ml_bu_ac": 174.1
+        },
+        "18037": {
+          "acres": 0,
+          "yield_bu_ac": 181.7,
+          "yield_ml_bu_ac": 187.7
+        },
+        "18041": {
+          "acres": 0,
+          "yield_bu_ac": 190.3,
+          "yield_ml_bu_ac": 182.8
+        },
+        "18047": {
+          "acres": 0,
+          "yield_bu_ac": 186.9,
+          "yield_ml_bu_ac": 179.3
+        },
+        "18049": {
+          "acres": 0,
+          "yield_bu_ac": 186.1,
+          "yield_ml_bu_ac": 170.5
+        },
+        "18051": {
+          "acres": 0,
+          "yield_bu_ac": 185.1,
+          "yield_ml_bu_ac": 181.9
+        },
+        "18053": {
+          "acres": 0,
+          "yield_bu_ac": 191.5,
+          "yield_ml_bu_ac": 188.6
+        },
+        "18055": {
+          "acres": 0,
+          "yield_bu_ac": 186.6,
+          "yield_ml_bu_ac": 179.2
+        },
+        "18057": {
+          "acres": 0,
+          "yield_bu_ac": 184.2,
+          "yield_ml_bu_ac": 179.4
+        },
+        "18059": {
+          "acres": 0,
+          "yield_bu_ac": 188.0,
+          "yield_ml_bu_ac": 187.4
+        },
+        "18061": {
+          "acres": 0,
+          "yield_bu_ac": 185.8,
+          "yield_ml_bu_ac": 158.6
+        },
+        "18063": {
+          "acres": 0,
+          "yield_bu_ac": 190.7,
+          "yield_ml_bu_ac": 177.2
+        },
+        "18065": {
+          "acres": 0,
+          "yield_bu_ac": 188.0,
+          "yield_ml_bu_ac": 168.1
+        },
+        "18067": {
+          "acres": 0,
+          "yield_bu_ac": 188.3,
+          "yield_ml_bu_ac": 185.8
+        },
+        "18073": {
+          "acres": 0,
+          "yield_bu_ac": 185.4,
+          "yield_ml_bu_ac": 183.9
+        },
+        "18075": {
+          "acres": 0,
+          "yield_bu_ac": 195.7,
+          "yield_ml_bu_ac": 186.6
+        },
+        "18081": {
+          "acres": 0,
+          "yield_bu_ac": 187.8,
+          "yield_ml_bu_ac": 172.2
+        },
+        "18085": {
+          "acres": 0,
+          "yield_bu_ac": 181.8,
+          "yield_ml_bu_ac": 173.1
+        },
+        "18087": {
+          "acres": 0,
+          "yield_bu_ac": 177.7,
+          "yield_ml_bu_ac": 152.0
+        },
+        "18089": {
+          "acres": 0,
+          "yield_bu_ac": 180.2,
+          "yield_ml_bu_ac": 173.2
+        },
+        "18091": {
+          "acres": 0,
+          "yield_bu_ac": 185.3,
+          "yield_ml_bu_ac": 170.3
+        },
+        "18095": {
+          "acres": 0,
+          "yield_bu_ac": 190.2,
+          "yield_ml_bu_ac": 180.0
+        },
+        "18097": {
+          "acres": 0,
+          "yield_bu_ac": 185.7,
+          "yield_ml_bu_ac": 167.6
+        },
+        "18099": {
+          "acres": 0,
+          "yield_bu_ac": 189.3,
+          "yield_ml_bu_ac": 171.9
+        },
+        "18103": {
+          "acres": 0,
+          "yield_bu_ac": 191.3,
+          "yield_ml_bu_ac": 185.5
+        },
+        "18107": {
+          "acres": 0,
+          "yield_bu_ac": 190.6,
+          "yield_ml_bu_ac": 178.4
+        },
+        "18109": {
+          "acres": 0,
+          "yield_bu_ac": 188.4,
+          "yield_ml_bu_ac": 175.6
+        },
+        "18111": {
+          "acres": 0,
+          "yield_bu_ac": 186.8,
+          "yield_ml_bu_ac": 184.4
+        },
+        "18113": {
+          "acres": 0,
+          "yield_bu_ac": 184.1,
+          "yield_ml_bu_ac": 171.8
+        },
+        "18123": {
+          "acres": 0,
+          "yield_bu_ac": 190.4,
+          "yield_ml_bu_ac": 173.0
+        },
+        "18129": {
+          "acres": 0,
+          "yield_bu_ac": 183.0,
+          "yield_ml_bu_ac": 180.4
+        },
+        "18135": {
+          "acres": 0,
+          "yield_bu_ac": 186.8,
+          "yield_ml_bu_ac": 179.5
+        },
+        "18139": {
+          "acres": 0,
+          "yield_bu_ac": 189.6,
+          "yield_ml_bu_ac": 181.2
+        },
+        "18141": {
+          "acres": 0,
+          "yield_bu_ac": 183.7,
+          "yield_ml_bu_ac": 176.9
+        },
+        "18145": {
+          "acres": 0,
+          "yield_bu_ac": 187.1,
+          "yield_ml_bu_ac": 192.1
+        },
+        "18147": {
+          "acres": 0,
+          "yield_bu_ac": 186.0,
+          "yield_ml_bu_ac": 181.4
+        },
+        "18151": {
+          "acres": 0,
+          "yield_bu_ac": 179.0,
+          "yield_ml_bu_ac": 164.7
+        },
+        "18153": {
+          "acres": 0,
+          "yield_bu_ac": 186.5,
+          "yield_ml_bu_ac": 170.6
+        },
+        "18157": {
+          "acres": 0,
+          "yield_bu_ac": 188.6,
+          "yield_ml_bu_ac": 184.8
+        },
+        "18159": {
+          "acres": 0,
+          "yield_bu_ac": 190.4,
+          "yield_ml_bu_ac": 197.6
+        },
+        "18161": {
+          "acres": 0,
+          "yield_bu_ac": 186.4,
+          "yield_ml_bu_ac": 174.5
+        },
+        "18171": {
+          "acres": 0,
+          "yield_bu_ac": 186.2,
+          "yield_ml_bu_ac": 188.8
+        },
+        "18175": {
+          "acres": 0,
+          "yield_bu_ac": 183.4,
+          "yield_ml_bu_ac": 165.9
+        },
+        "18177": {
+          "acres": 0,
+          "yield_bu_ac": 192.0,
+          "yield_ml_bu_ac": 170.5
+        },
+        "18179": {
+          "acres": 0,
+          "yield_bu_ac": 191.8,
+          "yield_ml_bu_ac": 188.0
+        },
+        "18181": {
+          "acres": 0,
+          "yield_bu_ac": 190.8,
+          "yield_ml_bu_ac": 191.5
+        },
+        "18183": {
+          "acres": 0,
+          "yield_bu_ac": 192.5,
+          "yield_ml_bu_ac": 181.7
+        }
+      },
+      "minnesota": {
+        "27001": {
+          "acres": 0,
+          "yield_bu_ac": 156.0,
+          "yield_ml_bu_ac": 150.4
+        },
+        "27003": {
+          "acres": 0,
+          "yield_bu_ac": 150.4,
+          "yield_ml_bu_ac": 157.7
+        },
+        "27005": {
+          "acres": 0,
+          "yield_bu_ac": 156.9,
+          "yield_ml_bu_ac": 157.1
+        },
+        "27009": {
+          "acres": 0,
+          "yield_bu_ac": 155.0,
+          "yield_ml_bu_ac": 152.9
+        },
+        "27011": {
+          "acres": 0,
+          "yield_bu_ac": 176.2,
+          "yield_ml_bu_ac": 188.4
+        },
+        "27013": {
+          "acres": 0,
+          "yield_bu_ac": 193.7,
+          "yield_ml_bu_ac": 194.5
+        },
+        "27015": {
+          "acres": 0,
+          "yield_bu_ac": 188.8,
+          "yield_ml_bu_ac": 191.3
+        },
+        "27017": {
+          "acres": 0,
+          "yield_bu_ac": 158.0,
+          "yield_ml_bu_ac": 153.3
+        },
+        "27019": {
+          "acres": 0,
+          "yield_bu_ac": 182.2,
+          "yield_ml_bu_ac": 179.4
+        },
+        "27023": {
+          "acres": 0,
+          "yield_bu_ac": 185.8,
+          "yield_ml_bu_ac": 189.5
+        },
+        "27027": {
+          "acres": 0,
+          "yield_bu_ac": 156.8,
+          "yield_ml_bu_ac": 173.5
+        },
+        "27029": {
+          "acres": 0,
+          "yield_bu_ac": 159.1,
+          "yield_ml_bu_ac": 153.1
+        },
+        "27033": {
+          "acres": 0,
+          "yield_bu_ac": 182.6,
+          "yield_ml_bu_ac": 190.8
+        },
+        "27035": {
+          "acres": 0,
+          "yield_bu_ac": 148.8,
+          "yield_ml_bu_ac": 142.8
+        },
+        "27037": {
+          "acres": 0,
+          "yield_bu_ac": 179.6,
+          "yield_ml_bu_ac": 179.9
+        },
+        "27039": {
+          "acres": 0,
+          "yield_bu_ac": 185.3,
+          "yield_ml_bu_ac": 177.4
+        },
+        "27041": {
+          "acres": 0,
+          "yield_bu_ac": 168.1,
+          "yield_ml_bu_ac": 166.9
+        },
+        "27043": {
+          "acres": 0,
+          "yield_bu_ac": 195.4,
+          "yield_ml_bu_ac": 195.8
+        },
+        "27045": {
+          "acres": 0,
+          "yield_bu_ac": 189.9,
+          "yield_ml_bu_ac": 184.7
+        },
+        "27047": {
+          "acres": 0,
+          "yield_bu_ac": 193.3,
+          "yield_ml_bu_ac": 182.1
+        },
+        "27049": {
+          "acres": 0,
+          "yield_bu_ac": 183.6,
+          "yield_ml_bu_ac": 187.3
+        },
+        "27051": {
+          "acres": 0,
+          "yield_bu_ac": 160.8,
+          "yield_ml_bu_ac": 179.8
+        },
+        "27055": {
+          "acres": 0,
+          "yield_bu_ac": 189.2,
+          "yield_ml_bu_ac": 187.8
+        },
+        "27057": {
+          "acres": 0,
+          "yield_bu_ac": 145.8,
+          "yield_ml_bu_ac": 147.2
+        },
+        "27059": {
+          "acres": 0,
+          "yield_bu_ac": 160.6,
+          "yield_ml_bu_ac": 158.1
+        },
+        "27063": {
+          "acres": 0,
+          "yield_bu_ac": 178.9,
+          "yield_ml_bu_ac": 183.5
+        },
+        "27065": {
+          "acres": 0,
+          "yield_bu_ac": 169.3,
+          "yield_ml_bu_ac": 173.1
+        },
+        "27067": {
+          "acres": 0,
+          "yield_bu_ac": 181.7,
+          "yield_ml_bu_ac": 189.8
+        },
+        "27073": {
+          "acres": 0,
+          "yield_bu_ac": 178.0,
+          "yield_ml_bu_ac": 185.6
+        },
+        "27079": {
+          "acres": 0,
+          "yield_bu_ac": 187.6,
+          "yield_ml_bu_ac": 188.9
+        },
+        "27085": {
+          "acres": 0,
+          "yield_bu_ac": 187.4,
+          "yield_ml_bu_ac": 183.4
+        },
+        "27087": {
+          "acres": 0,
+          "yield_bu_ac": 156.5,
+          "yield_ml_bu_ac": 157.9
+        },
+        "27089": {
+          "acres": 0,
+          "yield_bu_ac": 155.5,
+          "yield_ml_bu_ac": 173.0
+        },
+        "27093": {
+          "acres": 0,
+          "yield_bu_ac": 178.4,
+          "yield_ml_bu_ac": 173.8
+        },
+        "27095": {
+          "acres": 0,
+          "yield_bu_ac": 165.0,
+          "yield_ml_bu_ac": 164.4
+        },
+        "27097": {
+          "acres": 0,
+          "yield_bu_ac": 144.6,
+          "yield_ml_bu_ac": 145.0
+        },
+        "27099": {
+          "acres": 0,
+          "yield_bu_ac": 193.4,
+          "yield_ml_bu_ac": 178.6
+        },
+        "27103": {
+          "acres": 0,
+          "yield_bu_ac": 187.2,
+          "yield_ml_bu_ac": 182.9
+        },
+        "27107": {
+          "acres": 0,
+          "yield_bu_ac": 151.5,
+          "yield_ml_bu_ac": 176.7
+        },
+        "27109": {
+          "acres": 0,
+          "yield_bu_ac": 183.6,
+          "yield_ml_bu_ac": 186.6
+        },
+        "27111": {
+          "acres": 0,
+          "yield_bu_ac": 158.8,
+          "yield_ml_bu_ac": 162.3
+        },
+        "27113": {
+          "acres": 0,
+          "yield_bu_ac": 149.3,
+          "yield_ml_bu_ac": 151.2
+        },
+        "27115": {
+          "acres": 0,
+          "yield_bu_ac": 162.2,
+          "yield_ml_bu_ac": 152.3
+        },
+        "27117": {
+          "acres": 0,
+          "yield_bu_ac": 172.4,
+          "yield_ml_bu_ac": 184.7
+        },
+        "27119": {
+          "acres": 0,
+          "yield_bu_ac": 155.7,
+          "yield_ml_bu_ac": 174.8
+        },
+        "27125": {
+          "acres": 0,
+          "yield_bu_ac": 157.1,
+          "yield_ml_bu_ac": 153.5
+        },
+        "27129": {
+          "acres": 0,
+          "yield_bu_ac": 184.9,
+          "yield_ml_bu_ac": 191.0
+        },
+        "27131": {
+          "acres": 0,
+          "yield_bu_ac": 183.4,
+          "yield_ml_bu_ac": 179.3
+        },
+        "27133": {
+          "acres": 0,
+          "yield_bu_ac": 171.6,
+          "yield_ml_bu_ac": 182.4
+        },
+        "27139": {
+          "acres": 0,
+          "yield_bu_ac": 182.9,
+          "yield_ml_bu_ac": 182.3
+        },
+        "27141": {
+          "acres": 0,
+          "yield_bu_ac": 133.5,
+          "yield_ml_bu_ac": 145.3
+        },
+        "27143": {
+          "acres": 0,
+          "yield_bu_ac": 185.9,
+          "yield_ml_bu_ac": 183.1
+        },
+        "27145": {
+          "acres": 0,
+          "yield_bu_ac": 169.8,
+          "yield_ml_bu_ac": 162.2
+        },
+        "27147": {
+          "acres": 0,
+          "yield_bu_ac": 188.4,
+          "yield_ml_bu_ac": 193.0
+        },
+        "27149": {
+          "acres": 0,
+          "yield_bu_ac": 175.4,
+          "yield_ml_bu_ac": 189.7
+        },
+        "27151": {
+          "acres": 0,
+          "yield_bu_ac": 180.3,
+          "yield_ml_bu_ac": 180.8
+        },
+        "27155": {
+          "acres": 0,
+          "yield_bu_ac": 167.8,
+          "yield_ml_bu_ac": 186.9
+        },
+        "27157": {
+          "acres": 0,
+          "yield_bu_ac": 184.1,
+          "yield_ml_bu_ac": 186.0
+        },
+        "27159": {
+          "acres": 0,
+          "yield_bu_ac": 144.5,
+          "yield_ml_bu_ac": 149.6
+        },
+        "27161": {
+          "acres": 0,
+          "yield_bu_ac": 188.7,
+          "yield_ml_bu_ac": 186.9
+        },
+        "27163": {
+          "acres": 0,
+          "yield_bu_ac": 173.9,
+          "yield_ml_bu_ac": 165.4
+        },
+        "27165": {
+          "acres": 0,
+          "yield_bu_ac": 190.7,
+          "yield_ml_bu_ac": 196.1
+        },
+        "27167": {
+          "acres": 0,
+          "yield_bu_ac": 158.2,
+          "yield_ml_bu_ac": 180.6
+        },
+        "27169": {
+          "acres": 0,
+          "yield_bu_ac": 183.3,
+          "yield_ml_bu_ac": 178.0
+        },
+        "27171": {
+          "acres": 0,
+          "yield_bu_ac": 168.5,
+          "yield_ml_bu_ac": 160.9
+        }
+      },
+      "missouri": {
+        "29005": {
+          "acres": 0,
+          "yield_bu_ac": 183.2,
+          "yield_ml_bu_ac": 185.3
+        },
+        "29007": {
+          "acres": 0,
+          "yield_bu_ac": 191.0,
+          "yield_ml_bu_ac": 177.2
+        },
+        "29011": {
+          "acres": 0,
+          "yield_bu_ac": 168.5,
+          "yield_ml_bu_ac": 149.1
+        },
+        "29013": {
+          "acres": 0,
+          "yield_bu_ac": 186.3,
+          "yield_ml_bu_ac": 166.3
+        },
+        "29019": {
+          "acres": 0,
+          "yield_bu_ac": 190.5,
+          "yield_ml_bu_ac": 178.6
+        },
+        "29025": {
+          "acres": 0,
+          "yield_bu_ac": 185.6,
+          "yield_ml_bu_ac": 178.4
+        },
+        "29031": {
+          "acres": 0,
+          "yield_bu_ac": 188.0,
+          "yield_ml_bu_ac": 175.8
+        },
+        "29033": {
+          "acres": 0,
+          "yield_bu_ac": 191.5,
+          "yield_ml_bu_ac": 182.2
+        },
+        "29037": {
+          "acres": 0,
+          "yield_bu_ac": 196.1,
+          "yield_ml_bu_ac": 178.2
+        },
+        "29041": {
+          "acres": 0,
+          "yield_bu_ac": 188.2,
+          "yield_ml_bu_ac": 186.3
+        },
+        "29045": {
+          "acres": 0,
+          "yield_bu_ac": 187.9,
+          "yield_ml_bu_ac": 175.3
+        },
+        "29049": {
+          "acres": 0,
+          "yield_bu_ac": 186.1,
+          "yield_ml_bu_ac": 177.7
+        },
+        "29057": {
+          "acres": 0,
+          "yield_bu_ac": 169.3,
+          "yield_ml_bu_ac": 151.9
+        },
+        "29069": {
+          "acres": 0,
+          "yield_bu_ac": 181.5,
+          "yield_ml_bu_ac": 166.5
+        },
+        "29071": {
+          "acres": 0,
+          "yield_bu_ac": 186.0,
+          "yield_ml_bu_ac": 167.8
+        },
+        "29073": {
+          "acres": 0,
+          "yield_bu_ac": 188.1,
+          "yield_ml_bu_ac": 160.4
+        },
+        "29081": {
+          "acres": 0,
+          "yield_bu_ac": 181.4,
+          "yield_ml_bu_ac": 169.2
+        },
+        "29091": {
+          "acres": 0,
+          "yield_bu_ac": 177.4,
+          "yield_ml_bu_ac": 148.6
+        },
+        "29097": {
+          "acres": 0,
+          "yield_bu_ac": 162.1,
+          "yield_ml_bu_ac": 143.6
+        },
+        "29107": {
+          "acres": 0,
+          "yield_bu_ac": 198.7,
+          "yield_ml_bu_ac": 178.9
+        },
+        "29111": {
+          "acres": 0,
+          "yield_bu_ac": 184.6,
+          "yield_ml_bu_ac": 177.4
+        },
+        "29113": {
+          "acres": 0,
+          "yield_bu_ac": 187.6,
+          "yield_ml_bu_ac": 176.4
+        },
+        "29117": {
+          "acres": 0,
+          "yield_bu_ac": 184.4,
+          "yield_ml_bu_ac": 183.0
+        },
+        "29127": {
+          "acres": 0,
+          "yield_bu_ac": 190.7,
+          "yield_ml_bu_ac": 181.2
+        },
+        "29131": {
+          "acres": 0,
+          "yield_bu_ac": 181.9,
+          "yield_ml_bu_ac": 146.0
+        },
+        "29133": {
+          "acres": 0,
+          "yield_bu_ac": 195.2,
+          "yield_ml_bu_ac": 174.2
+        },
+        "29139": {
+          "acres": 0,
+          "yield_bu_ac": 191.8,
+          "yield_ml_bu_ac": 164.1
+        },
+        "29143": {
+          "acres": 0,
+          "yield_bu_ac": 184.5,
+          "yield_ml_bu_ac": 162.1
+        },
+        "29145": {
+          "acres": 0,
+          "yield_bu_ac": 160.3,
+          "yield_ml_bu_ac": 134.7
+        },
+        "29151": {
+          "acres": 0,
+          "yield_bu_ac": 184.6,
+          "yield_ml_bu_ac": 156.2
+        },
+        "29159": {
+          "acres": 0,
+          "yield_bu_ac": 189.6,
+          "yield_ml_bu_ac": 166.8
+        },
+        "29163": {
+          "acres": 0,
+          "yield_bu_ac": 187.7,
+          "yield_ml_bu_ac": 173.2
+        },
+        "29165": {
+          "acres": 0,
+          "yield_bu_ac": 186.8,
+          "yield_ml_bu_ac": 182.2
+        },
+        "29173": {
+          "acres": 0,
+          "yield_bu_ac": 188.3,
+          "yield_ml_bu_ac": 172.9
+        },
+        "29175": {
+          "acres": 0,
+          "yield_bu_ac": 193.0,
+          "yield_ml_bu_ac": 175.1
+        },
+        "29177": {
+          "acres": 0,
+          "yield_bu_ac": 189.0,
+          "yield_ml_bu_ac": 181.9
+        },
+        "29185": {
+          "acres": 0,
+          "yield_bu_ac": 181.7,
+          "yield_ml_bu_ac": 147.0
+        },
+        "29186": {
+          "acres": 0,
+          "yield_bu_ac": 191.9,
+          "yield_ml_bu_ac": 156.8
+        },
+        "29195": {
+          "acres": 0,
+          "yield_bu_ac": 192.2,
+          "yield_ml_bu_ac": 182.2
+        },
+        "29205": {
+          "acres": 0,
+          "yield_bu_ac": 191.3,
+          "yield_ml_bu_ac": 175.0
+        },
+        "29207": {
+          "acres": 0,
+          "yield_bu_ac": 184.9,
+          "yield_ml_bu_ac": 165.6
+        },
+        "29211": {
+          "acres": 0,
+          "yield_bu_ac": 187.8,
+          "yield_ml_bu_ac": 166.5
+        },
+        "29219": {
+          "acres": 0,
+          "yield_bu_ac": 189.3,
+          "yield_ml_bu_ac": 171.1
+        },
+        "29227": {
+          "acres": 0,
+          "yield_bu_ac": 185.1,
+          "yield_ml_bu_ac": 173.0
+        }
+      },
+      "wisconsin": {
+        "55001": {
+          "acres": 0,
+          "yield_bu_ac": 166.0,
+          "yield_ml_bu_ac": 170.8
+        },
+        "55005": {
+          "acres": 0,
+          "yield_bu_ac": 149.6,
+          "yield_ml_bu_ac": 157.5
+        },
+        "55009": {
+          "acres": 0,
+          "yield_bu_ac": 178.0,
+          "yield_ml_bu_ac": 179.4
+        },
+        "55011": {
+          "acres": 0,
+          "yield_bu_ac": 173.9,
+          "yield_ml_bu_ac": 172.6
+        },
+        "55013": {
+          "acres": 0,
+          "yield_bu_ac": 147.7,
+          "yield_ml_bu_ac": 156.5
+        },
+        "55015": {
+          "acres": 0,
+          "yield_bu_ac": 174.1,
+          "yield_ml_bu_ac": 165.7
+        },
+        "55017": {
+          "acres": 0,
+          "yield_bu_ac": 157.6,
+          "yield_ml_bu_ac": 160.0
+        },
+        "55019": {
+          "acres": 0,
+          "yield_bu_ac": 171.0,
+          "yield_ml_bu_ac": 160.6
+        },
+        "55021": {
+          "acres": 0,
+          "yield_bu_ac": 177.7,
+          "yield_ml_bu_ac": 186.2
+        },
+        "55023": {
+          "acres": 0,
+          "yield_bu_ac": 184.0,
+          "yield_ml_bu_ac": 181.7
+        },
+        "55025": {
+          "acres": 0,
+          "yield_bu_ac": 180.3,
+          "yield_ml_bu_ac": 184.7
+        },
+        "55027": {
+          "acres": 0,
+          "yield_bu_ac": 179.0,
+          "yield_ml_bu_ac": 175.2
+        },
+        "55029": {
+          "acres": 0,
+          "yield_bu_ac": 158.6,
+          "yield_ml_bu_ac": 175.8
+        },
+        "55033": {
+          "acres": 0,
+          "yield_bu_ac": 158.0,
+          "yield_ml_bu_ac": 158.1
+        },
+        "55035": {
+          "acres": 0,
+          "yield_bu_ac": 162.4,
+          "yield_ml_bu_ac": 162.8
+        },
+        "55039": {
+          "acres": 0,
+          "yield_bu_ac": 172.4,
+          "yield_ml_bu_ac": 178.5
+        },
+        "55041": {
+          "acres": 0,
+          "yield_bu_ac": 150.5,
+          "yield_ml_bu_ac": 140.3
+        },
+        "55043": {
+          "acres": 0,
+          "yield_bu_ac": 186.1,
+          "yield_ml_bu_ac": 190.8
+        },
+        "55045": {
+          "acres": 0,
+          "yield_bu_ac": 184.1,
+          "yield_ml_bu_ac": 191.5
+        },
+        "55047": {
+          "acres": 0,
+          "yield_bu_ac": 176.4,
+          "yield_ml_bu_ac": 187.1
+        },
+        "55049": {
+          "acres": 0,
+          "yield_bu_ac": 179.8,
+          "yield_ml_bu_ac": 188.2
+        },
+        "55053": {
+          "acres": 0,
+          "yield_bu_ac": 176.0,
+          "yield_ml_bu_ac": 171.4
+        },
+        "55055": {
+          "acres": 0,
+          "yield_bu_ac": 180.7,
+          "yield_ml_bu_ac": 186.0
+        },
+        "55057": {
+          "acres": 0,
+          "yield_bu_ac": 175.6,
+          "yield_ml_bu_ac": 172.6
+        },
+        "55059": {
+          "acres": 0,
+          "yield_bu_ac": 179.8,
+          "yield_ml_bu_ac": 191.4
+        },
+        "55061": {
+          "acres": 0,
+          "yield_bu_ac": 158.8,
+          "yield_ml_bu_ac": 168.6
+        },
+        "55063": {
+          "acres": 0,
+          "yield_bu_ac": 180.8,
+          "yield_ml_bu_ac": 183.4
+        },
+        "55065": {
+          "acres": 0,
+          "yield_bu_ac": 181.2,
+          "yield_ml_bu_ac": 193.2
+        },
+        "55067": {
+          "acres": 0,
+          "yield_bu_ac": 162.6,
+          "yield_ml_bu_ac": 146.4
+        },
+        "55069": {
+          "acres": 0,
+          "yield_bu_ac": 155.9,
+          "yield_ml_bu_ac": 142.7
+        },
+        "55071": {
+          "acres": 0,
+          "yield_bu_ac": 157.9,
+          "yield_ml_bu_ac": 167.4
+        },
+        "55073": {
+          "acres": 0,
+          "yield_bu_ac": 155.1,
+          "yield_ml_bu_ac": 154.9
+        },
+        "55075": {
+          "acres": 0,
+          "yield_bu_ac": 167.7,
+          "yield_ml_bu_ac": 182.3
+        },
+        "55077": {
+          "acres": 0,
+          "yield_bu_ac": 179.6,
+          "yield_ml_bu_ac": 193.8
+        },
+        "55081": {
+          "acres": 0,
+          "yield_bu_ac": 176.0,
+          "yield_ml_bu_ac": 173.4
+        },
+        "55083": {
+          "acres": 0,
+          "yield_bu_ac": 173.4,
+          "yield_ml_bu_ac": 179.9
+        },
+        "55087": {
+          "acres": 0,
+          "yield_bu_ac": 178.8,
+          "yield_ml_bu_ac": 189.1
+        },
+        "55089": {
+          "acres": 0,
+          "yield_bu_ac": 172.3,
+          "yield_ml_bu_ac": 179.5
+        },
+        "55091": {
+          "acres": 0,
+          "yield_bu_ac": 165.8,
+          "yield_ml_bu_ac": 170.8
+        },
+        "55093": {
+          "acres": 0,
+          "yield_bu_ac": 169.5,
+          "yield_ml_bu_ac": 180.5
+        },
+        "55095": {
+          "acres": 0,
+          "yield_bu_ac": 160.8,
+          "yield_ml_bu_ac": 161.2
+        },
+        "55097": {
+          "acres": 0,
+          "yield_bu_ac": 174.1,
+          "yield_ml_bu_ac": 157.4
+        },
+        "55099": {
+          "acres": 0,
+          "yield_bu_ac": 142.3,
+          "yield_ml_bu_ac": 138.7
+        },
+        "55101": {
+          "acres": 0,
+          "yield_bu_ac": 179.6,
+          "yield_ml_bu_ac": 194.2
+        },
+        "55103": {
+          "acres": 0,
+          "yield_bu_ac": 180.2,
+          "yield_ml_bu_ac": 176.7
+        },
+        "55105": {
+          "acres": 0,
+          "yield_bu_ac": 183.2,
+          "yield_ml_bu_ac": 187.1
+        },
+        "55107": {
+          "acres": 0,
+          "yield_bu_ac": 147.2,
+          "yield_ml_bu_ac": 158.0
+        },
+        "55109": {
+          "acres": 0,
+          "yield_bu_ac": 158.3,
+          "yield_ml_bu_ac": 159.7
+        },
+        "55111": {
+          "acres": 0,
+          "yield_bu_ac": 179.3,
+          "yield_ml_bu_ac": 174.8
+        },
+        "55115": {
+          "acres": 0,
+          "yield_bu_ac": 173.5,
+          "yield_ml_bu_ac": 174.6
+        },
+        "55117": {
+          "acres": 0,
+          "yield_bu_ac": 168.0,
+          "yield_ml_bu_ac": 169.1
+        },
+        "55119": {
+          "acres": 0,
+          "yield_bu_ac": 154.5,
+          "yield_ml_bu_ac": 153.6
+        },
+        "55121": {
+          "acres": 0,
+          "yield_bu_ac": 176.4,
+          "yield_ml_bu_ac": 163.9
+        },
+        "55123": {
+          "acres": 0,
+          "yield_bu_ac": 177.8,
+          "yield_ml_bu_ac": 186.2
+        },
+        "55127": {
+          "acres": 0,
+          "yield_bu_ac": 181.2,
+          "yield_ml_bu_ac": 187.3
+        },
+        "55129": {
+          "acres": 0,
+          "yield_bu_ac": 138.1,
+          "yield_ml_bu_ac": 155.3
+        },
+        "55131": {
+          "acres": 0,
+          "yield_bu_ac": 175.9,
+          "yield_ml_bu_ac": 167.7
+        },
+        "55133": {
+          "acres": 0,
+          "yield_bu_ac": 176.0,
+          "yield_ml_bu_ac": 179.9
+        },
+        "55135": {
+          "acres": 0,
+          "yield_bu_ac": 177.0,
+          "yield_ml_bu_ac": 158.9
+        },
+        "55137": {
+          "acres": 0,
+          "yield_bu_ac": 179.4,
+          "yield_ml_bu_ac": 171.6
+        },
+        "55139": {
+          "acres": 0,
+          "yield_bu_ac": 179.8,
+          "yield_ml_bu_ac": 180.4
+        },
+        "55141": {
+          "acres": 0,
+          "yield_bu_ac": 175.3,
+          "yield_ml_bu_ac": 163.2
+        }
+      }
+    },
+    "wet": {
+      "illinois": {
+        "17001": {
+          "acres": 0,
+          "yield_bu_ac": 186.8,
+          "yield_ml_bu_ac": 176.3
+        },
+        "17005": {
+          "acres": 0,
+          "yield_bu_ac": 192.7,
+          "yield_ml_bu_ac": 182.4
+        },
+        "17007": {
+          "acres": 0,
+          "yield_bu_ac": 172.0,
+          "yield_ml_bu_ac": 178.3
+        },
+        "17011": {
+          "acres": 0,
+          "yield_bu_ac": 182.3,
+          "yield_ml_bu_ac": 184.5
+        },
+        "17013": {
+          "acres": 0,
+          "yield_bu_ac": 186.0,
+          "yield_ml_bu_ac": 173.3
+        },
+        "17015": {
+          "acres": 0,
+          "yield_bu_ac": 181.1,
+          "yield_ml_bu_ac": 184.2
+        },
+        "17023": {
+          "acres": 0,
+          "yield_bu_ac": 189.4,
+          "yield_ml_bu_ac": 176.0
+        },
+        "17025": {
+          "acres": 0,
+          "yield_bu_ac": 183.6,
+          "yield_ml_bu_ac": 179.9
+        },
+        "17029": {
+          "acres": 0,
+          "yield_bu_ac": 192.3,
+          "yield_ml_bu_ac": 182.3
+        },
+        "17033": {
+          "acres": 0,
+          "yield_bu_ac": 185.1,
+          "yield_ml_bu_ac": 173.3
+        },
+        "17037": {
+          "acres": 0,
+          "yield_bu_ac": 176.4,
+          "yield_ml_bu_ac": 187.7
+        },
+        "17041": {
+          "acres": 0,
+          "yield_bu_ac": 192.6,
+          "yield_ml_bu_ac": 183.6
+        },
+        "17049": {
+          "acres": 0,
+          "yield_bu_ac": 187.2,
+          "yield_ml_bu_ac": 179.2
+        },
+        "17055": {
+          "acres": 0,
+          "yield_bu_ac": 181.8,
+          "yield_ml_bu_ac": 175.5
+        },
+        "17057": {
+          "acres": 0,
+          "yield_bu_ac": 188.8,
+          "yield_ml_bu_ac": 177.6
+        },
+        "17061": {
+          "acres": 0,
+          "yield_bu_ac": 185.2,
+          "yield_ml_bu_ac": 187.5
+        },
+        "17071": {
+          "acres": 0,
+          "yield_bu_ac": 187.3,
+          "yield_ml_bu_ac": 185.9
+        },
+        "17077": {
+          "acres": 0,
+          "yield_bu_ac": 178.5,
+          "yield_ml_bu_ac": 168.8
+        },
+        "17079": {
+          "acres": 0,
+          "yield_bu_ac": 187.4,
+          "yield_ml_bu_ac": 175.3
+        },
+        "17081": {
+          "acres": 0,
+          "yield_bu_ac": 180.8,
+          "yield_ml_bu_ac": 172.0
+        },
+        "17085": {
+          "acres": 0,
+          "yield_bu_ac": 173.3,
+          "yield_ml_bu_ac": 185.9
+        },
+        "17087": {
+          "acres": 0,
+          "yield_bu_ac": 184.3,
+          "yield_ml_bu_ac": 172.0
+        },
+        "17095": {
+          "acres": 0,
+          "yield_bu_ac": 187.4,
+          "yield_ml_bu_ac": 186.6
+        },
+        "17097": {
+          "acres": 0,
+          "yield_bu_ac": 168.7,
+          "yield_ml_bu_ac": 182.0
+        },
+        "17099": {
+          "acres": 0,
+          "yield_bu_ac": 185.9,
+          "yield_ml_bu_ac": 191.8
+        },
+        "17101": {
+          "acres": 0,
+          "yield_bu_ac": 187.1,
+          "yield_ml_bu_ac": 172.1
+        },
+        "17103": {
+          "acres": 0,
+          "yield_bu_ac": 184.7,
+          "yield_ml_bu_ac": 185.4
+        },
+        "17105": {
+          "acres": 0,
+          "yield_bu_ac": 187.6,
+          "yield_ml_bu_ac": 194.2
+        },
+        "17111": {
+          "acres": 0,
+          "yield_bu_ac": 174.0,
+          "yield_ml_bu_ac": 171.9
+        },
+        "17113": {
+          "acres": 0,
+          "yield_bu_ac": 193.8,
+          "yield_ml_bu_ac": 187.4
+        },
+        "17115": {
+          "acres": 0,
+          "yield_bu_ac": 193.7,
+          "yield_ml_bu_ac": 188.2
+        },
+        "17117": {
+          "acres": 0,
+          "yield_bu_ac": 186.2,
+          "yield_ml_bu_ac": 194.1
+        },
+        "17119": {
+          "acres": 0,
+          "yield_bu_ac": 183.2,
+          "yield_ml_bu_ac": 181.8
+        },
+        "17121": {
+          "acres": 0,
+          "yield_bu_ac": 183.8,
+          "yield_ml_bu_ac": 178.4
+        },
+        "17123": {
+          "acres": 0,
+          "yield_bu_ac": 188.5,
+          "yield_ml_bu_ac": 189.6
+        },
+        "17125": {
+          "acres": 0,
+          "yield_bu_ac": 185.2,
+          "yield_ml_bu_ac": 169.4
+        },
+        "17127": {
+          "acres": 0,
+          "yield_bu_ac": 186.1,
+          "yield_ml_bu_ac": 174.3
+        },
+        "17129": {
+          "acres": 0,
+          "yield_bu_ac": 190.3,
+          "yield_ml_bu_ac": 189.9
+        },
+        "17133": {
+          "acres": 0,
+          "yield_bu_ac": 179.5,
+          "yield_ml_bu_ac": 169.1
+        },
+        "17139": {
+          "acres": 0,
+          "yield_bu_ac": 195.4,
+          "yield_ml_bu_ac": 184.9
+        },
+        "17141": {
+          "acres": 0,
+          "yield_bu_ac": 177.8,
+          "yield_ml_bu_ac": 185.4
+        },
+        "17143": {
+          "acres": 0,
+          "yield_bu_ac": 191.0,
+          "yield_ml_bu_ac": 187.2
+        },
+        "17145": {
+          "acres": 0,
+          "yield_bu_ac": 185.3,
+          "yield_ml_bu_ac": 172.2
+        },
+        "17147": {
+          "acres": 0,
+          "yield_bu_ac": 197.9,
+          "yield_ml_bu_ac": 182.9
+        },
+        "17151": {
+          "acres": 0,
+          "yield_bu_ac": 185.9,
+          "yield_ml_bu_ac": 178.4
+        },
+        "17153": {
+          "acres": 0,
+          "yield_bu_ac": 184.2,
+          "yield_ml_bu_ac": 168.7
+        },
+        "17155": {
+          "acres": 0,
+          "yield_bu_ac": 186.1,
+          "yield_ml_bu_ac": 187.5
+        },
+        "17157": {
+          "acres": 0,
+          "yield_bu_ac": 183.7,
+          "yield_ml_bu_ac": 174.5
+        },
+        "17159": {
+          "acres": 0,
+          "yield_bu_ac": 183.7,
+          "yield_ml_bu_ac": 182.2
+        },
+        "17161": {
+          "acres": 0,
+          "yield_bu_ac": 182.4,
+          "yield_ml_bu_ac": 187.4
+        },
+        "17163": {
+          "acres": 0,
+          "yield_bu_ac": 185.3,
+          "yield_ml_bu_ac": 180.3
+        },
+        "17167": {
+          "acres": 0,
+          "yield_bu_ac": 194.4,
+          "yield_ml_bu_ac": 192.7
+        },
+        "17173": {
+          "acres": 0,
+          "yield_bu_ac": 193.8,
+          "yield_ml_bu_ac": 178.7
+        },
+        "17175": {
+          "acres": 0,
+          "yield_bu_ac": 181.2,
+          "yield_ml_bu_ac": 188.6
+        },
+        "17177": {
+          "acres": 0,
+          "yield_bu_ac": 174.8,
+          "yield_ml_bu_ac": 185.5
+        },
+        "17179": {
+          "acres": 0,
+          "yield_bu_ac": 194.2,
+          "yield_ml_bu_ac": 187.1
+        },
+        "17183": {
+          "acres": 0,
+          "yield_bu_ac": 192.8,
+          "yield_ml_bu_ac": 192.5
+        },
+        "17185": {
+          "acres": 0,
+          "yield_bu_ac": 185.4,
+          "yield_ml_bu_ac": 182.8
+        },
+        "17189": {
+          "acres": 0,
+          "yield_bu_ac": 184.1,
+          "yield_ml_bu_ac": 180.5
+        },
+        "17191": {
+          "acres": 0,
+          "yield_bu_ac": 184.4,
+          "yield_ml_bu_ac": 177.6
+        },
+        "17195": {
+          "acres": 0,
+          "yield_bu_ac": 183.3,
+          "yield_ml_bu_ac": 189.3
+        },
+        "17197": {
+          "acres": 0,
+          "yield_bu_ac": 178.1,
+          "yield_ml_bu_ac": 185.2
+        },
+        "17201": {
+          "acres": 0,
+          "yield_bu_ac": 173.6,
+          "yield_ml_bu_ac": 186.0
+        },
+        "17203": {
+          "acres": 0,
+          "yield_bu_ac": 196.2,
+          "yield_ml_bu_ac": 191.4
+        }
+      },
+      "indiana": {
+        "18001": {
+          "acres": 0,
+          "yield_bu_ac": 185.0,
+          "yield_ml_bu_ac": 184.7
+        },
+        "18003": {
+          "acres": 0,
+          "yield_bu_ac": 185.5,
+          "yield_ml_bu_ac": 194.1
+        },
+        "18005": {
+          "acres": 0,
+          "yield_bu_ac": 181.2,
+          "yield_ml_bu_ac": 176.0
+        },
+        "18007": {
+          "acres": 0,
+          "yield_bu_ac": 186.8,
+          "yield_ml_bu_ac": 184.5
+        },
+        "18009": {
+          "acres": 0,
+          "yield_bu_ac": 175.8,
+          "yield_ml_bu_ac": 185.7
+        },
+        "18011": {
+          "acres": 0,
+          "yield_bu_ac": 189.2,
+          "yield_ml_bu_ac": 184.9
+        },
+        "18015": {
+          "acres": 0,
+          "yield_bu_ac": 187.7,
+          "yield_ml_bu_ac": 183.7
+        },
+        "18017": {
+          "acres": 0,
+          "yield_bu_ac": 185.2,
+          "yield_ml_bu_ac": 183.6
+        },
+        "18021": {
+          "acres": 0,
+          "yield_bu_ac": 185.1,
+          "yield_ml_bu_ac": 175.6
+        },
+        "18023": {
+          "acres": 0,
+          "yield_bu_ac": 182.4,
+          "yield_ml_bu_ac": 187.3
+        },
+        "18027": {
+          "acres": 0,
+          "yield_bu_ac": 184.3,
+          "yield_ml_bu_ac": 181.8
+        },
+        "18031": {
+          "acres": 0,
+          "yield_bu_ac": 182.9,
+          "yield_ml_bu_ac": 177.9
+        },
+        "18033": {
+          "acres": 0,
+          "yield_bu_ac": 177.6,
+          "yield_ml_bu_ac": 174.7
+        },
+        "18035": {
+          "acres": 0,
+          "yield_bu_ac": 179.8,
+          "yield_ml_bu_ac": 169.1
+        },
+        "18037": {
+          "acres": 0,
+          "yield_bu_ac": 178.1,
+          "yield_ml_bu_ac": 173.6
+        },
+        "18041": {
+          "acres": 0,
+          "yield_bu_ac": 184.3,
+          "yield_ml_bu_ac": 171.6
+        },
+        "18047": {
+          "acres": 0,
+          "yield_bu_ac": 180.0,
+          "yield_ml_bu_ac": 173.4
+        },
+        "18049": {
+          "acres": 0,
+          "yield_bu_ac": 180.2,
+          "yield_ml_bu_ac": 170.4
+        },
+        "18051": {
+          "acres": 0,
+          "yield_bu_ac": 180.6,
+          "yield_ml_bu_ac": 181.1
+        },
+        "18053": {
+          "acres": 0,
+          "yield_bu_ac": 182.0,
+          "yield_ml_bu_ac": 185.9
+        },
+        "18055": {
+          "acres": 0,
+          "yield_bu_ac": 182.3,
+          "yield_ml_bu_ac": 178.4
+        },
+        "18057": {
+          "acres": 0,
+          "yield_bu_ac": 182.1,
+          "yield_ml_bu_ac": 176.6
+        },
+        "18059": {
+          "acres": 0,
+          "yield_bu_ac": 181.4,
+          "yield_ml_bu_ac": 171.2
+        },
+        "18061": {
+          "acres": 0,
+          "yield_bu_ac": 181.0,
+          "yield_ml_bu_ac": 158.4
+        },
+        "18063": {
+          "acres": 0,
+          "yield_bu_ac": 187.8,
+          "yield_ml_bu_ac": 175.9
+        },
+        "18065": {
+          "acres": 0,
+          "yield_bu_ac": 183.0,
+          "yield_ml_bu_ac": 165.1
+        },
+        "18067": {
+          "acres": 0,
+          "yield_bu_ac": 182.7,
+          "yield_ml_bu_ac": 184.5
+        },
+        "18073": {
+          "acres": 0,
+          "yield_bu_ac": 179.8,
+          "yield_ml_bu_ac": 177.6
+        },
+        "18075": {
+          "acres": 0,
+          "yield_bu_ac": 185.1,
+          "yield_ml_bu_ac": 183.2
+        },
+        "18081": {
+          "acres": 0,
+          "yield_bu_ac": 184.7,
+          "yield_ml_bu_ac": 172.3
+        },
+        "18085": {
+          "acres": 0,
+          "yield_bu_ac": 177.3,
+          "yield_ml_bu_ac": 168.4
+        },
+        "18087": {
+          "acres": 0,
+          "yield_bu_ac": 171.1,
+          "yield_ml_bu_ac": 151.4
+        },
+        "18089": {
+          "acres": 0,
+          "yield_bu_ac": 176.6,
+          "yield_ml_bu_ac": 172.3
+        },
+        "18091": {
+          "acres": 0,
+          "yield_bu_ac": 177.6,
+          "yield_ml_bu_ac": 164.8
+        },
+        "18095": {
+          "acres": 0,
+          "yield_bu_ac": 182.6,
+          "yield_ml_bu_ac": 177.1
+        },
+        "18097": {
+          "acres": 0,
+          "yield_bu_ac": 182.6,
+          "yield_ml_bu_ac": 167.3
+        },
+        "18099": {
+          "acres": 0,
+          "yield_bu_ac": 182.2,
+          "yield_ml_bu_ac": 165.7
+        },
+        "18103": {
+          "acres": 0,
+          "yield_bu_ac": 184.3,
+          "yield_ml_bu_ac": 184.3
+        },
+        "18107": {
+          "acres": 0,
+          "yield_bu_ac": 189.2,
+          "yield_ml_bu_ac": 179.0
+        },
+        "18109": {
+          "acres": 0,
+          "yield_bu_ac": 185.3,
+          "yield_ml_bu_ac": 174.5
+        },
+        "18111": {
+          "acres": 0,
+          "yield_bu_ac": 184.2,
+          "yield_ml_bu_ac": 182.3
+        },
+        "18113": {
+          "acres": 0,
+          "yield_bu_ac": 181.5,
+          "yield_ml_bu_ac": 169.4
+        },
+        "18123": {
+          "acres": 0,
+          "yield_bu_ac": 185.7,
+          "yield_ml_bu_ac": 172.4
+        },
+        "18129": {
+          "acres": 0,
+          "yield_bu_ac": 178.9,
+          "yield_ml_bu_ac": 177.6
+        },
+        "18135": {
+          "acres": 0,
+          "yield_bu_ac": 175.0,
+          "yield_ml_bu_ac": 173.5
+        },
+        "18139": {
+          "acres": 0,
+          "yield_bu_ac": 183.2,
+          "yield_ml_bu_ac": 195.6
+        },
+        "18141": {
+          "acres": 0,
+          "yield_bu_ac": 181.4,
+          "yield_ml_bu_ac": 174.0
+        },
+        "18145": {
+          "acres": 0,
+          "yield_bu_ac": 184.2,
+          "yield_ml_bu_ac": 177.8
+        },
+        "18147": {
+          "acres": 0,
+          "yield_bu_ac": 183.0,
+          "yield_ml_bu_ac": 181.4
+        },
+        "18151": {
+          "acres": 0,
+          "yield_bu_ac": 174.1,
+          "yield_ml_bu_ac": 161.4
+        },
+        "18153": {
+          "acres": 0,
+          "yield_bu_ac": 183.2,
+          "yield_ml_bu_ac": 171.2
+        },
+        "18157": {
+          "acres": 0,
+          "yield_bu_ac": 186.3,
+          "yield_ml_bu_ac": 185.3
+        },
+        "18159": {
+          "acres": 0,
+          "yield_bu_ac": 183.8,
+          "yield_ml_bu_ac": 193.8
+        },
+        "18161": {
+          "acres": 0,
+          "yield_bu_ac": 179.9,
+          "yield_ml_bu_ac": 171.5
+        },
+        "18171": {
+          "acres": 0,
+          "yield_bu_ac": 183.7,
+          "yield_ml_bu_ac": 188.1
+        },
+        "18175": {
+          "acres": 0,
+          "yield_bu_ac": 177.9,
+          "yield_ml_bu_ac": 168.1
+        },
+        "18177": {
+          "acres": 0,
+          "yield_bu_ac": 183.4,
+          "yield_ml_bu_ac": 170.4
+        },
+        "18179": {
+          "acres": 0,
+          "yield_bu_ac": 181.1,
+          "yield_ml_bu_ac": 183.9
+        },
+        "18181": {
+          "acres": 0,
+          "yield_bu_ac": 182.7,
+          "yield_ml_bu_ac": 188.9
+        },
+        "18183": {
+          "acres": 0,
+          "yield_bu_ac": 183.9,
+          "yield_ml_bu_ac": 178.7
+        }
+      },
+      "minnesota": {
+        "27001": {
+          "acres": 0,
+          "yield_bu_ac": 154.7,
+          "yield_ml_bu_ac": 152.0
+        },
+        "27003": {
+          "acres": 0,
+          "yield_bu_ac": 146.9,
+          "yield_ml_bu_ac": 157.1
+        },
+        "27005": {
+          "acres": 0,
+          "yield_bu_ac": 156.2,
+          "yield_ml_bu_ac": 157.8
+        },
+        "27009": {
+          "acres": 0,
+          "yield_bu_ac": 151.1,
+          "yield_ml_bu_ac": 152.8
+        },
+        "27011": {
+          "acres": 0,
+          "yield_bu_ac": 178.4,
+          "yield_ml_bu_ac": 189.3
+        },
+        "27013": {
+          "acres": 0,
+          "yield_bu_ac": 190.5,
+          "yield_ml_bu_ac": 195.7
+        },
+        "27015": {
+          "acres": 0,
+          "yield_bu_ac": 185.8,
+          "yield_ml_bu_ac": 189.4
+        },
+        "27017": {
+          "acres": 0,
+          "yield_bu_ac": 156.7,
+          "yield_ml_bu_ac": 153.1
+        },
+        "27019": {
+          "acres": 0,
+          "yield_bu_ac": 178.7,
+          "yield_ml_bu_ac": 178.4
+        },
+        "27023": {
+          "acres": 0,
+          "yield_bu_ac": 181.7,
+          "yield_ml_bu_ac": 188.6
+        },
+        "27027": {
+          "acres": 0,
+          "yield_bu_ac": 154.4,
+          "yield_ml_bu_ac": 173.8
+        },
+        "27029": {
+          "acres": 0,
+          "yield_bu_ac": 157.2,
+          "yield_ml_bu_ac": 156.3
+        },
+        "27033": {
+          "acres": 0,
+          "yield_bu_ac": 176.4,
+          "yield_ml_bu_ac": 189.3
+        },
+        "27035": {
+          "acres": 0,
+          "yield_bu_ac": 147.1,
+          "yield_ml_bu_ac": 154.9
+        },
+        "27037": {
+          "acres": 0,
+          "yield_bu_ac": 175.3,
+          "yield_ml_bu_ac": 175.9
+        },
+        "27039": {
+          "acres": 0,
+          "yield_bu_ac": 180.6,
+          "yield_ml_bu_ac": 179.2
+        },
+        "27041": {
+          "acres": 0,
+          "yield_bu_ac": 165.7,
+          "yield_ml_bu_ac": 165.8
+        },
+        "27043": {
+          "acres": 0,
+          "yield_bu_ac": 191.8,
+          "yield_ml_bu_ac": 195.5
+        },
+        "27045": {
+          "acres": 0,
+          "yield_bu_ac": 187.2,
+          "yield_ml_bu_ac": 200.9
+        },
+        "27047": {
+          "acres": 0,
+          "yield_bu_ac": 190.8,
+          "yield_ml_bu_ac": 180.0
+        },
+        "27049": {
+          "acres": 0,
+          "yield_bu_ac": 178.3,
+          "yield_ml_bu_ac": 186.6
+        },
+        "27051": {
+          "acres": 0,
+          "yield_bu_ac": 164.6,
+          "yield_ml_bu_ac": 184.4
+        },
+        "27055": {
+          "acres": 0,
+          "yield_bu_ac": 184.2,
+          "yield_ml_bu_ac": 185.6
+        },
+        "27057": {
+          "acres": 0,
+          "yield_bu_ac": 143.5,
+          "yield_ml_bu_ac": 161.0
+        },
+        "27059": {
+          "acres": 0,
+          "yield_bu_ac": 156.8,
+          "yield_ml_bu_ac": 156.2
+        },
+        "27063": {
+          "acres": 0,
+          "yield_bu_ac": 175.6,
+          "yield_ml_bu_ac": 183.6
+        },
+        "27065": {
+          "acres": 0,
+          "yield_bu_ac": 163.1,
+          "yield_ml_bu_ac": 173.2
+        },
+        "27067": {
+          "acres": 0,
+          "yield_bu_ac": 177.9,
+          "yield_ml_bu_ac": 202.0
+        },
+        "27073": {
+          "acres": 0,
+          "yield_bu_ac": 179.7,
+          "yield_ml_bu_ac": 189.8
+        },
+        "27079": {
+          "acres": 0,
+          "yield_bu_ac": 185.2,
+          "yield_ml_bu_ac": 187.9
+        },
+        "27085": {
+          "acres": 0,
+          "yield_bu_ac": 182.9,
+          "yield_ml_bu_ac": 185.6
+        },
+        "27087": {
+          "acres": 0,
+          "yield_bu_ac": 153.8,
+          "yield_ml_bu_ac": 158.1
+        },
+        "27089": {
+          "acres": 0,
+          "yield_bu_ac": 157.2,
+          "yield_ml_bu_ac": 188.4
+        },
+        "27093": {
+          "acres": 0,
+          "yield_bu_ac": 175.8,
+          "yield_ml_bu_ac": 173.3
+        },
+        "27095": {
+          "acres": 0,
+          "yield_bu_ac": 162.9,
+          "yield_ml_bu_ac": 164.3
+        },
+        "27097": {
+          "acres": 0,
+          "yield_bu_ac": 141.8,
+          "yield_ml_bu_ac": 156.5
+        },
+        "27099": {
+          "acres": 0,
+          "yield_bu_ac": 186.1,
+          "yield_ml_bu_ac": 179.1
+        },
+        "27103": {
+          "acres": 0,
+          "yield_bu_ac": 183.8,
+          "yield_ml_bu_ac": 183.0
+        },
+        "27107": {
+          "acres": 0,
+          "yield_bu_ac": 149.6,
+          "yield_ml_bu_ac": 177.0
+        },
+        "27109": {
+          "acres": 0,
+          "yield_bu_ac": 177.9,
+          "yield_ml_bu_ac": 186.5
+        },
+        "27111": {
+          "acres": 0,
+          "yield_bu_ac": 159.9,
+          "yield_ml_bu_ac": 163.6
+        },
+        "27113": {
+          "acres": 0,
+          "yield_bu_ac": 146.9,
+          "yield_ml_bu_ac": 167.1
+        },
+        "27115": {
+          "acres": 0,
+          "yield_bu_ac": 156.9,
+          "yield_ml_bu_ac": 151.4
+        },
+        "27117": {
+          "acres": 0,
+          "yield_bu_ac": 168.2,
+          "yield_ml_bu_ac": 184.9
+        },
+        "27119": {
+          "acres": 0,
+          "yield_bu_ac": 154.8,
+          "yield_ml_bu_ac": 174.9
+        },
+        "27125": {
+          "acres": 0,
+          "yield_bu_ac": 156.8,
+          "yield_ml_bu_ac": 153.8
+        },
+        "27129": {
+          "acres": 0,
+          "yield_bu_ac": 181.7,
+          "yield_ml_bu_ac": 191.3
+        },
+        "27131": {
+          "acres": 0,
+          "yield_bu_ac": 180.0,
+          "yield_ml_bu_ac": 178.5
+        },
+        "27133": {
+          "acres": 0,
+          "yield_bu_ac": 170.0,
+          "yield_ml_bu_ac": 185.0
+        },
+        "27139": {
+          "acres": 0,
+          "yield_bu_ac": 181.9,
+          "yield_ml_bu_ac": 182.1
+        },
+        "27141": {
+          "acres": 0,
+          "yield_bu_ac": 130.1,
+          "yield_ml_bu_ac": 146.1
+        },
+        "27143": {
+          "acres": 0,
+          "yield_bu_ac": 181.6,
+          "yield_ml_bu_ac": 183.2
+        },
+        "27145": {
+          "acres": 0,
+          "yield_bu_ac": 168.0,
+          "yield_ml_bu_ac": 161.2
+        },
+        "27147": {
+          "acres": 0,
+          "yield_bu_ac": 185.1,
+          "yield_ml_bu_ac": 179.1
+        },
+        "27149": {
+          "acres": 0,
+          "yield_bu_ac": 178.0,
+          "yield_ml_bu_ac": 191.1
+        },
+        "27151": {
+          "acres": 0,
+          "yield_bu_ac": 179.3,
+          "yield_ml_bu_ac": 182.4
+        },
+        "27155": {
+          "acres": 0,
+          "yield_bu_ac": 171.2,
+          "yield_ml_bu_ac": 187.6
+        },
+        "27157": {
+          "acres": 0,
+          "yield_bu_ac": 179.9,
+          "yield_ml_bu_ac": 184.1
+        },
+        "27159": {
+          "acres": 0,
+          "yield_bu_ac": 143.2,
+          "yield_ml_bu_ac": 163.8
+        },
+        "27161": {
+          "acres": 0,
+          "yield_bu_ac": 185.7,
+          "yield_ml_bu_ac": 187.6
+        },
+        "27163": {
+          "acres": 0,
+          "yield_bu_ac": 170.1,
+          "yield_ml_bu_ac": 165.4
+        },
+        "27165": {
+          "acres": 0,
+          "yield_bu_ac": 186.9,
+          "yield_ml_bu_ac": 194.1
+        },
+        "27167": {
+          "acres": 0,
+          "yield_bu_ac": 160.2,
+          "yield_ml_bu_ac": 182.0
+        },
+        "27169": {
+          "acres": 0,
+          "yield_bu_ac": 178.6,
+          "yield_ml_bu_ac": 178.3
+        },
+        "27171": {
+          "acres": 0,
+          "yield_bu_ac": 165.9,
+          "yield_ml_bu_ac": 161.1
+        }
+      },
+      "missouri": {
+        "29005": {
+          "acres": 0,
+          "yield_bu_ac": 183.5,
+          "yield_ml_bu_ac": 184.0
+        },
+        "29007": {
+          "acres": 0,
+          "yield_bu_ac": 190.1,
+          "yield_ml_bu_ac": 175.1
+        },
+        "29011": {
+          "acres": 0,
+          "yield_bu_ac": 160.0,
+          "yield_ml_bu_ac": 146.4
+        },
+        "29013": {
+          "acres": 0,
+          "yield_bu_ac": 183.5,
+          "yield_ml_bu_ac": 166.8
+        },
+        "29019": {
+          "acres": 0,
+          "yield_bu_ac": 189.9,
+          "yield_ml_bu_ac": 169.3
+        },
+        "29025": {
+          "acres": 0,
+          "yield_bu_ac": 186.3,
+          "yield_ml_bu_ac": 178.3
+        },
+        "29031": {
+          "acres": 0,
+          "yield_bu_ac": 186.5,
+          "yield_ml_bu_ac": 177.2
+        },
+        "29033": {
+          "acres": 0,
+          "yield_bu_ac": 191.6,
+          "yield_ml_bu_ac": 184.4
+        },
+        "29037": {
+          "acres": 0,
+          "yield_bu_ac": 196.1,
+          "yield_ml_bu_ac": 178.1
+        },
+        "29041": {
+          "acres": 0,
+          "yield_bu_ac": 189.7,
+          "yield_ml_bu_ac": 185.2
+        },
+        "29045": {
+          "acres": 0,
+          "yield_bu_ac": 188.7,
+          "yield_ml_bu_ac": 176.3
+        },
+        "29049": {
+          "acres": 0,
+          "yield_bu_ac": 186.0,
+          "yield_ml_bu_ac": 178.3
+        },
+        "29057": {
+          "acres": 0,
+          "yield_bu_ac": 160.1,
+          "yield_ml_bu_ac": 148.6
+        },
+        "29069": {
+          "acres": 0,
+          "yield_bu_ac": 179.6,
+          "yield_ml_bu_ac": 164.3
+        },
+        "29071": {
+          "acres": 0,
+          "yield_bu_ac": 186.0,
+          "yield_ml_bu_ac": 183.8
+        },
+        "29073": {
+          "acres": 0,
+          "yield_bu_ac": 187.4,
+          "yield_ml_bu_ac": 166.6
+        },
+        "29081": {
+          "acres": 0,
+          "yield_bu_ac": 182.0,
+          "yield_ml_bu_ac": 167.2
+        },
+        "29091": {
+          "acres": 0,
+          "yield_bu_ac": 177.3,
+          "yield_ml_bu_ac": 147.8
+        },
+        "29097": {
+          "acres": 0,
+          "yield_bu_ac": 155.5,
+          "yield_ml_bu_ac": 139.6
+        },
+        "29107": {
+          "acres": 0,
+          "yield_bu_ac": 197.6,
+          "yield_ml_bu_ac": 174.7
+        },
+        "29111": {
+          "acres": 0,
+          "yield_bu_ac": 184.6,
+          "yield_ml_bu_ac": 180.1
+        },
+        "29113": {
+          "acres": 0,
+          "yield_bu_ac": 188.2,
+          "yield_ml_bu_ac": 174.8
+        },
+        "29117": {
+          "acres": 0,
+          "yield_bu_ac": 185.1,
+          "yield_ml_bu_ac": 181.8
+        },
+        "29127": {
+          "acres": 0,
+          "yield_bu_ac": 190.9,
+          "yield_ml_bu_ac": 179.7
+        },
+        "29131": {
+          "acres": 0,
+          "yield_bu_ac": 182.2,
+          "yield_ml_bu_ac": 146.0
+        },
+        "29133": {
+          "acres": 0,
+          "yield_bu_ac": 193.4,
+          "yield_ml_bu_ac": 176.0
+        },
+        "29139": {
+          "acres": 0,
+          "yield_bu_ac": 192.3,
+          "yield_ml_bu_ac": 164.1
+        },
+        "29143": {
+          "acres": 0,
+          "yield_bu_ac": 183.5,
+          "yield_ml_bu_ac": 160.0
+        },
+        "29145": {
+          "acres": 0,
+          "yield_bu_ac": 151.6,
+          "yield_ml_bu_ac": 126.7
+        },
+        "29151": {
+          "acres": 0,
+          "yield_bu_ac": 183.7,
+          "yield_ml_bu_ac": 161.1
+        },
+        "29159": {
+          "acres": 0,
+          "yield_bu_ac": 188.8,
+          "yield_ml_bu_ac": 165.1
+        },
+        "29163": {
+          "acres": 0,
+          "yield_bu_ac": 186.7,
+          "yield_ml_bu_ac": 172.9
+        },
+        "29165": {
+          "acres": 0,
+          "yield_bu_ac": 185.8,
+          "yield_ml_bu_ac": 194.6
+        },
+        "29173": {
+          "acres": 0,
+          "yield_bu_ac": 188.1,
+          "yield_ml_bu_ac": 172.7
+        },
+        "29175": {
+          "acres": 0,
+          "yield_bu_ac": 192.0,
+          "yield_ml_bu_ac": 176.4
+        },
+        "29177": {
+          "acres": 0,
+          "yield_bu_ac": 189.6,
+          "yield_ml_bu_ac": 185.0
+        },
+        "29185": {
+          "acres": 0,
+          "yield_bu_ac": 176.3,
+          "yield_ml_bu_ac": 143.3
+        },
+        "29186": {
+          "acres": 0,
+          "yield_bu_ac": 190.7,
+          "yield_ml_bu_ac": 157.8
+        },
+        "29195": {
+          "acres": 0,
+          "yield_bu_ac": 192.2,
+          "yield_ml_bu_ac": 179.9
+        },
+        "29205": {
+          "acres": 0,
+          "yield_bu_ac": 190.8,
+          "yield_ml_bu_ac": 176.7
+        },
+        "29207": {
+          "acres": 0,
+          "yield_bu_ac": 183.0,
+          "yield_ml_bu_ac": 166.9
+        },
+        "29211": {
+          "acres": 0,
+          "yield_bu_ac": 186.6,
+          "yield_ml_bu_ac": 164.3
+        },
+        "29219": {
+          "acres": 0,
+          "yield_bu_ac": 188.4,
+          "yield_ml_bu_ac": 176.6
+        },
+        "29227": {
+          "acres": 0,
+          "yield_bu_ac": 184.3,
+          "yield_ml_bu_ac": 174.3
+        }
+      },
+      "wisconsin": {
+        "55001": {
+          "acres": 0,
+          "yield_bu_ac": 161.4,
+          "yield_ml_bu_ac": 170.1
+        },
+        "55005": {
+          "acres": 0,
+          "yield_bu_ac": 145.3,
+          "yield_ml_bu_ac": 155.4
+        },
+        "55009": {
+          "acres": 0,
+          "yield_bu_ac": 171.6,
+          "yield_ml_bu_ac": 179.8
+        },
+        "55011": {
+          "acres": 0,
+          "yield_bu_ac": 167.6,
+          "yield_ml_bu_ac": 174.1
+        },
+        "55013": {
+          "acres": 0,
+          "yield_bu_ac": 143.5,
+          "yield_ml_bu_ac": 139.4
+        },
+        "55015": {
+          "acres": 0,
+          "yield_bu_ac": 165.8,
+          "yield_ml_bu_ac": 164.3
+        },
+        "55017": {
+          "acres": 0,
+          "yield_bu_ac": 154.1,
+          "yield_ml_bu_ac": 158.6
+        },
+        "55019": {
+          "acres": 0,
+          "yield_bu_ac": 163.3,
+          "yield_ml_bu_ac": 157.7
+        },
+        "55021": {
+          "acres": 0,
+          "yield_bu_ac": 172.0,
+          "yield_ml_bu_ac": 185.1
+        },
+        "55023": {
+          "acres": 0,
+          "yield_bu_ac": 179.0,
+          "yield_ml_bu_ac": 176.8
+        },
+        "55025": {
+          "acres": 0,
+          "yield_bu_ac": 174.9,
+          "yield_ml_bu_ac": 179.8
+        },
+        "55027": {
+          "acres": 0,
+          "yield_bu_ac": 174.3,
+          "yield_ml_bu_ac": 171.5
+        },
+        "55029": {
+          "acres": 0,
+          "yield_bu_ac": 154.2,
+          "yield_ml_bu_ac": 176.4
+        },
+        "55033": {
+          "acres": 0,
+          "yield_bu_ac": 153.8,
+          "yield_ml_bu_ac": 158.5
+        },
+        "55035": {
+          "acres": 0,
+          "yield_bu_ac": 157.6,
+          "yield_ml_bu_ac": 162.6
+        },
+        "55039": {
+          "acres": 0,
+          "yield_bu_ac": 166.2,
+          "yield_ml_bu_ac": 174.5
+        },
+        "55041": {
+          "acres": 0,
+          "yield_bu_ac": 145.9,
+          "yield_ml_bu_ac": 141.7
+        },
+        "55043": {
+          "acres": 0,
+          "yield_bu_ac": 172.9,
+          "yield_ml_bu_ac": 185.2
+        },
+        "55045": {
+          "acres": 0,
+          "yield_bu_ac": 173.2,
+          "yield_ml_bu_ac": 188.2
+        },
+        "55047": {
+          "acres": 0,
+          "yield_bu_ac": 170.5,
+          "yield_ml_bu_ac": 180.9
+        },
+        "55049": {
+          "acres": 0,
+          "yield_bu_ac": 171.5,
+          "yield_ml_bu_ac": 182.9
+        },
+        "55053": {
+          "acres": 0,
+          "yield_bu_ac": 169.9,
+          "yield_ml_bu_ac": 171.5
+        },
+        "55055": {
+          "acres": 0,
+          "yield_bu_ac": 172.7,
+          "yield_ml_bu_ac": 180.7
+        },
+        "55057": {
+          "acres": 0,
+          "yield_bu_ac": 171.3,
+          "yield_ml_bu_ac": 173.5
+        },
+        "55059": {
+          "acres": 0,
+          "yield_bu_ac": 165.1,
+          "yield_ml_bu_ac": 179.5
+        },
+        "55061": {
+          "acres": 0,
+          "yield_bu_ac": 154.0,
+          "yield_ml_bu_ac": 165.7
+        },
+        "55063": {
+          "acres": 0,
+          "yield_bu_ac": 174.5,
+          "yield_ml_bu_ac": 183.6
+        },
+        "55065": {
+          "acres": 0,
+          "yield_bu_ac": 170.4,
+          "yield_ml_bu_ac": 189.6
+        },
+        "55067": {
+          "acres": 0,
+          "yield_bu_ac": 156.1,
+          "yield_ml_bu_ac": 145.3
+        },
+        "55069": {
+          "acres": 0,
+          "yield_bu_ac": 150.1,
+          "yield_ml_bu_ac": 143.7
+        },
+        "55071": {
+          "acres": 0,
+          "yield_bu_ac": 151.4,
+          "yield_ml_bu_ac": 164.6
+        },
+        "55073": {
+          "acres": 0,
+          "yield_bu_ac": 152.4,
+          "yield_ml_bu_ac": 141.8
+        },
+        "55075": {
+          "acres": 0,
+          "yield_bu_ac": 161.8,
+          "yield_ml_bu_ac": 181.6
+        },
+        "55077": {
+          "acres": 0,
+          "yield_bu_ac": 170.3,
+          "yield_ml_bu_ac": 176.5
+        },
+        "55081": {
+          "acres": 0,
+          "yield_bu_ac": 171.9,
+          "yield_ml_bu_ac": 169.6
+        },
+        "55083": {
+          "acres": 0,
+          "yield_bu_ac": 168.7,
+          "yield_ml_bu_ac": 179.7
+        },
+        "55087": {
+          "acres": 0,
+          "yield_bu_ac": 173.0,
+          "yield_ml_bu_ac": 187.7
+        },
+        "55089": {
+          "acres": 0,
+          "yield_bu_ac": 167.4,
+          "yield_ml_bu_ac": 178.2
+        },
+        "55091": {
+          "acres": 0,
+          "yield_bu_ac": 162.1,
+          "yield_ml_bu_ac": 172.0
+        },
+        "55093": {
+          "acres": 0,
+          "yield_bu_ac": 164.5,
+          "yield_ml_bu_ac": 175.4
+        },
+        "55095": {
+          "acres": 0,
+          "yield_bu_ac": 156.9,
+          "yield_ml_bu_ac": 162.1
+        },
+        "55097": {
+          "acres": 0,
+          "yield_bu_ac": 167.5,
+          "yield_ml_bu_ac": 155.6
+        },
+        "55099": {
+          "acres": 0,
+          "yield_bu_ac": 138.4,
+          "yield_ml_bu_ac": 135.1
+        },
+        "55101": {
+          "acres": 0,
+          "yield_bu_ac": 165.8,
+          "yield_ml_bu_ac": 188.7
+        },
+        "55103": {
+          "acres": 0,
+          "yield_bu_ac": 173.7,
+          "yield_ml_bu_ac": 175.6
+        },
+        "55105": {
+          "acres": 0,
+          "yield_bu_ac": 173.5,
+          "yield_ml_bu_ac": 180.4
+        },
+        "55107": {
+          "acres": 0,
+          "yield_bu_ac": 143.2,
+          "yield_ml_bu_ac": 155.2
+        },
+        "55109": {
+          "acres": 0,
+          "yield_bu_ac": 155.0,
+          "yield_ml_bu_ac": 159.8
+        },
+        "55111": {
+          "acres": 0,
+          "yield_bu_ac": 173.7,
+          "yield_ml_bu_ac": 172.3
+        },
+        "55115": {
+          "acres": 0,
+          "yield_bu_ac": 170.1,
+          "yield_ml_bu_ac": 172.2
+        },
+        "55117": {
+          "acres": 0,
+          "yield_bu_ac": 161.5,
+          "yield_ml_bu_ac": 166.8
+        },
+        "55119": {
+          "acres": 0,
+          "yield_bu_ac": 148.8,
+          "yield_ml_bu_ac": 149.6
+        },
+        "55121": {
+          "acres": 0,
+          "yield_bu_ac": 169.0,
+          "yield_ml_bu_ac": 163.4
+        },
+        "55123": {
+          "acres": 0,
+          "yield_bu_ac": 176.2,
+          "yield_ml_bu_ac": 177.6
+        },
+        "55127": {
+          "acres": 0,
+          "yield_bu_ac": 166.9,
+          "yield_ml_bu_ac": 182.2
+        },
+        "55129": {
+          "acres": 0,
+          "yield_bu_ac": 135.6,
+          "yield_ml_bu_ac": 139.8
+        },
+        "55131": {
+          "acres": 0,
+          "yield_bu_ac": 167.6,
+          "yield_ml_bu_ac": 168.6
+        },
+        "55133": {
+          "acres": 0,
+          "yield_bu_ac": 167.6,
+          "yield_ml_bu_ac": 178.3
+        },
+        "55135": {
+          "acres": 0,
+          "yield_bu_ac": 172.7,
+          "yield_ml_bu_ac": 170.0
+        },
+        "55137": {
+          "acres": 0,
+          "yield_bu_ac": 173.7,
+          "yield_ml_bu_ac": 170.6
+        },
+        "55139": {
+          "acres": 0,
+          "yield_bu_ac": 173.2,
+          "yield_ml_bu_ac": 181.3
+        },
+        "55141": {
+          "acres": 0,
+          "yield_bu_ac": 169.8,
+          "yield_ml_bu_ac": 159.3
+        }
+      }
+    }
+  }
+}
