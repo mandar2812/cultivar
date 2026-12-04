@@ -40,6 +40,13 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-
 #legend h4 { font-weight: 600; margin-bottom: 4px; color: #4a5568; }
 .legend-item { display: flex; align-items: center; gap: 6px; margin: 2px 0; }
 .legend-swatch { width: 14px; height: 14px; border-radius: 2px; border: 1px solid rgba(0,0,0,0.1); }
+#asofBanner {
+  position: absolute; top: 58px; left: 20px; z-index: 1000;
+  background: rgba(255,255,255,0.92); padding: 6px 12px;
+  border-radius: 4px; font-size: 13px; color: #2d3748;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.12); display: none;
+}
+#asofBanner.complete { background: #fffaf0; border: 1px solid #f6ad55; color: #7b341e; }
 
 #histogramPanel {
   position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%);
@@ -122,6 +129,8 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-
 
 <div id="map"></div>
 
+<div id="asofBanner"></div>
+
 <div id="legend">
   <h4>Yield (bu/ac)</h4>
 </div>
@@ -135,6 +144,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-
     <span class="histo-close" id="histoCloseBtn">&times;</span>
   </div>
   <div id="histoChart"></div>
+  <div id="stateAvgLine" style="display:none;font-size:12px;color:#4a5568;margin-top:4px;"></div>
   <div class="histo-legend">
     <div class="histo-legend-item" data-series="pred"><span class="histo-legend-swatch histo-bar-pred"></span> Predicted</div>
     <div class="histo-legend-item" data-series="usda"><span class="histo-legend-swatch histo-bar-usda"></span> Historical (USDA)</div>
@@ -154,9 +164,30 @@ function predictionsUrl() {
 }
 const COUNTIES_URL = 'https://cdn.jsdelivr.net/npm/us-atlas@3/counties-10m.json';
 
-const COLOR_SCALE = d3.scaleQuantize()
-  .domain([30, 70])
-  .range(['#d73027', '#f46d43', '#fdae61', '#fee08b', '#d9ef8b', '#a6d96a', '#66bd63', '#1a9850']);
+// Per-crop colour domain: corn yields run roughly twice soybean's, so one
+// shared domain would paint every corn county the same colour.
+const CROP_CONFIG = {
+  soybean: { domain: [30, 70] },
+  corn: { domain: [110, 230] },
+};
+const COLOR_RANGE = ['#d73027', '#f46d43', '#fdae61', '#fee08b', '#d9ef8b', '#a6d96a', '#66bd63', '#1a9850'];
+
+function currentCrop() {
+  return document.getElementById('cropSelect').value || 'soybean';
+}
+function cropConfig() {
+  return CROP_CONFIG[currentCrop()] || CROP_CONFIG.soybean;
+}
+function colorScale(y) {
+  return d3.scaleQuantize().domain(cropConfig().domain).range(COLOR_RANGE)(y);
+}
+function cropUsdaYields(raw) {
+  // usda_yields.json may be crop-keyed ({ soybean: {...}, corn: {...} }) or
+  // the legacy flat { state: { year: { county: yield } } } soybean-only file.
+  if (!raw) return {};
+  if ('wisconsin' in raw) return currentCrop() === 'soybean' ? raw : {};
+  return raw[currentCrop()] || {};
+}
 
 const map = L.map('map', { zoomControl: false }).setView([44, -92], 6);
 L.control.zoom({ position: 'bottomleft' }).addTo(map);
@@ -199,7 +230,7 @@ let countyLayer = L.geoJSON(null, {
       countyLayer.resetStyle(layer);
       const fips = layer.feature.id;
       const y = yieldData[fips];
-      layer.setStyle({ fillColor: y != null ? COLOR_SCALE(y) : '#e2e8f0' });
+      layer.setStyle({ fillColor: y != null ? colorScale(y) : '#e2e8f0' });
     });
     layer.on('click', () => {
       const fips = layer.feature.id;
@@ -218,6 +249,8 @@ let currentHistoState = null;
 let currentCountyFips = null;
 let countiesJson = null;
 let usdaYields = {};
+let usdaYieldsRaw = {};
+let usdaStateRaw = {};
 let fipsCountyMap = {};
 let highlightedSeries = null; // null = both, 'pred', 'usda'
 
@@ -228,10 +261,18 @@ async function loadCounties() {
 
 async function loadUsdaYields() {
   try {
-    const resp = await fetch('predictions/usda_yields.json');
-    usdaYields = await resp.json();
+    const resp = await fetch('predictions/usda_yields.json?t=' + Date.now());
+    usdaYieldsRaw = await resp.json();
+    usdaYields = cropUsdaYields(usdaYieldsRaw);
   } catch (e) {
     console.error('Failed to load USDA yields:', e);
+  }
+  try {
+    const resp = await fetch('predictions/usda_state_yields.json?t=' + Date.now());
+    usdaStateRaw = await resp.json();
+  } catch (e) {
+    // Optional file: current-year state averages are not published yet.
+    usdaStateRaw = {};
   }
 }
 
@@ -254,7 +295,7 @@ function updateMap() {
   countyLayer.eachLayer((layer) => {
     const fips = layer.feature.id;
     const y = yieldData[fips];
-    layer.setStyle({ fillColor: y != null ? COLOR_SCALE(y) : '#e2e8f0' });
+    layer.setStyle({ fillColor: y != null ? colorScale(y) : '#e2e8f0' });
   });
 }
 
@@ -264,12 +305,14 @@ const histoStateSel = document.getElementById('histoStateSelect');
 const histoYearSel = document.getElementById('histoYearSelect');
 const histoChartEl = document.getElementById('histoChart');
 
+// Shared state-FIPS table (all states either crop's predictions use).
+const STATE_FIPS = {
+  '17': 'illinois', '18': 'indiana', '19': 'iowa', '27': 'minnesota',
+  '29': 'missouri', '31': 'nebraska', '55': 'wisconsin',
+};
+
 function getStateNameFromFips(fips) {
-  const code = fips.slice(0, 2);
-  const lookup = {
-    '17': 'illinois', '18': 'indiana', '19': 'iowa', '27': 'minnesota', '29': 'missouri', '55': 'wisconsin'
-  };
-  return lookup[code] || null;
+  return STATE_FIPS[fips.slice(0, 2)] || null;
 }
 
 function openHistogram(state, fips) {
@@ -278,6 +321,7 @@ function openHistogram(state, fips) {
   histoStateSel.value = state;
   populateYearSelect(state);
   histoPanel.style.display = 'block';
+  updateStateAvg();
   renderHistogram(state, histoYearSel.value);
   renderCountyTimeSeries(state, fips);
 }
@@ -303,12 +347,10 @@ function populateYearSelect(state) {
 
 function getPredictedYields(state) {
   const vals = [];
-  const stateFipsPrefix = {
-    'illinois': '17', 'indiana': '18', 'minnesota': '27', 'missouri': '29', 'wisconsin': '55'
-  }[state];
-  if (!stateFipsPrefix) return vals;
+  const prefix = Object.keys(STATE_FIPS).find(k => STATE_FIPS[k] === state);
+  if (!prefix) return vals;
   for (const [fips, yld] of Object.entries(yieldData)) {
-    if (fips.startsWith(stateFipsPrefix)) vals.push(yld);
+    if (fips.startsWith(prefix)) vals.push(yld);
   }
   return vals;
 }
@@ -458,7 +500,11 @@ function renderCountyTimeSeries(state, fips) {
     if (yld != null) data.push({ year: +y, yield: yld, source: 'usda' });
   }
   const predYield = yieldData[fips];
-  if (predYield != null) data.push({ year: +years[years.length - 1] + 1, yield: predYield, source: 'pred' });
+  // Place the prediction at the forecast season's year. USDA now carries the
+  // same year's actual yield, so predicted and actual land side by side.
+  const runYear = parseInt(String(lastPredictions?.run_date || ''), 10);
+  const predYear = (isNaN(runYear) ? +years[years.length - 1] + 1 : runYear);
+  if (predYield != null) data.push({ year: predYear, yield: predYield, source: 'pred' });
 
   if (data.length < 2) { clearTs(); return; }
   countyTsTitle.style.display = 'block';
@@ -535,7 +581,7 @@ function renderCountyTimeSeries(state, fips) {
     .data(data)
     .enter().append('circle')
     .attr('class', 'ts-dot')
-    .attr('cx', d => x(d.year))
+    .attr('cx', d => x(d.year) + (d.source === 'pred' ? 5 : 0))
     .attr('cy', d => y(d.yield))
     .attr('r', d => d.source === 'pred' ? 6 : 3.5)
     .attr('fill', d => d.source === 'pred' ? '#e53e3e' : '#48bb78')
@@ -622,21 +668,52 @@ function refreshStatus() {
     ? `ML: ${estimatorName()}`
     : 'Model: simulation';
   const scenario = document.getElementById('scenarioSelect').value;
+  const runDate = lastPredictions.run_date || '?';
+  const doy = lastPredictions.data_through_julian;
+  const crop = currentCrop();
+  const runYear = parseInt(String(runDate).slice(0, 4), 10);
+  // Observed weather stops at data_through_julian; past ~DOY 275 the growing
+  // season is over, so the scenarios all see the same finished season.
+  const seasonComplete = doy != null && doy >= 275;
   statusEl.textContent =
-    `Data through DOY ${lastPredictions.data_through_julian || '?'}` +
-    ` | Run: ${lastPredictions.run_date || '?'}` +
+    `${crop} · season ${isNaN(runYear) ? '?' : runYear}` +
+    ` | data through DOY ${doy ?? '?'} (${runDate})` +
     ` | Scenario: ${scenario}` +
     ` | ${modelLabel}` +
     ` | ${Object.keys(yieldData).length} counties`;
+
+  const banner = document.getElementById('asofBanner');
+  if (seasonComplete) {
+    banner.style.display = 'block';
+    banner.className = 'complete';
+    banner.textContent =
+      `Season ${isNaN(runYear) ? '?' : runYear} complete: forecast cut off at ` +
+      `${runDate} (DOY ${doy}), before harvest — every scenario was run with the ` +
+      `same observed weather.`;
+  } else {
+    banner.style.display = 'block';
+    banner.className = '';
+    banner.textContent =
+      `Season ${isNaN(runYear) ? '?' : runYear}: forecast as of ${runDate}` +
+      (doy != null ? ` (DOY ${doy})` : '');
+  }
 }
 
 function updateLegend() {
-  const h4 = document.querySelector('#legend h4');
+  const legend = document.getElementById('legend');
   const scenario = document.getElementById('scenarioSelect').value;
   const modelTag = selectedModel() === 'ml'
     ? `ML (${estimatorName()})`
     : 'simulation';
-  h4.textContent = `Yield (bu/ac) — ${modelTag}`;
+  const cfg = cropConfig();
+  const step = (cfg.domain[1] - cfg.domain[0]) / COLOR_RANGE.length;
+  legend.innerHTML = `<h4>Yield (bu/ac) — ${modelTag}</h4>` +
+    COLOR_RANGE.map((c, i) => {
+      const lo = cfg.domain[0] + i * step;
+      const hi = lo + step;
+      return `<div class="legend-item"><span class="legend-swatch" style="background:${c}"></span>` +
+        `${lo.toFixed(0)}–${hi.toFixed(0)}</div>`;
+    }).join('');
   const predItem = document.querySelector('.histo-legend-item[data-series="pred"]');
   if (predItem) {
     predItem.innerHTML =
@@ -645,11 +722,55 @@ function updateLegend() {
   }
 }
 
+// One scenario → the selector does nothing; grey it out and say why.
+function updateScenarioAvailability() {
+  const n = lastPredictions ? Object.keys(lastPredictions.scenarios || {}).length : 0;
+  const sel = document.getElementById('scenarioSelect');
+  sel.disabled = n <= 1;
+  sel.title = n <= 1 ? 'Only one weather scenario in this run' : '';
+}
+
+// Predicted state average against the official USDA state average for the
+// run year (county-level USDA data for the current year arrives in January).
+function updateStateAvg() {
+  const el = document.getElementById('stateAvgLine');
+  const state = histoStateSel.value;
+  if (!state || !lastPredictions) { el.style.display = 'none'; return; }
+  const runYear = parseInt(String(lastPredictions.run_date || ''), 10);
+  const stateSeries = usdaStateRaw[currentCrop()] || {};
+  const usdaNow = (stateSeries[state] || {})[String(runYear)];
+  const predVals = getPredictedYields(state);
+  if (predVals.length === 0 && usdaNow == null) { el.style.display = 'none'; return; }
+  const predMean = predVals.length
+    ? predVals.reduce((a, b) => a + b, 0) / predVals.length
+    : null;
+  const scenario = document.getElementById('scenarioSelect').value;
+  const modelTag = selectedModel() === 'ml'
+    ? `ML (${estimatorName()})`
+    : 'simulation';
+  el.style.display = 'block';
+  if (predMean == null) {
+    el.textContent = `State average ${runYear}: USDA ${usdaNow.toFixed(1)} bu/ac`;
+    return;
+  }
+  if (usdaNow == null) {
+    el.textContent = `State average: predicted ${predMean.toFixed(1)} bu/ac ` +
+      `(${scenario} · ${modelTag}); USDA ${runYear} state average not published yet.`;
+    return;
+  }
+  const diff = predMean - usdaNow;
+  const sign = diff >= 0 ? '+' : '−';
+  el.textContent = `State average ${runYear}: predicted ${predMean.toFixed(1)} vs USDA ` +
+    `${usdaNow.toFixed(1)} bu/ac (${sign}${Math.abs(diff).toFixed(1)}) — ` +
+    `${scenario} · ${modelTag}`;
+}
+
 function refreshAfterSelectionChange() {
   rebuildYieldData();
   updateMap();
   refreshStatus();
   updateLegend();
+  updateStateAvg();
   if (histoPanel.style.display === 'block') {
     renderHistogram(histoStateSel.value, histoYearSel.value);
     renderCountyTimeSeries(histoStateSel.value, currentCountyFips);
@@ -662,6 +783,7 @@ async function loadPredictions() {
     const url = predictionsUrl() + '?t=' + Date.now();
     const resp = await fetch(url);
     const data = await resp.json();
+    usdaYields = cropUsdaYields(usdaYieldsRaw);
     lastPredictions = data;
     const estimator = lastPredictions.metadata?.yield_estimator || 'none';
     const mlOpt = document.querySelector('#modelSelect option[value="ml"]');
@@ -676,6 +798,7 @@ async function loadPredictions() {
     updateMap();
     refreshStatus();
     updateLegend();
+    updateScenarioAvailability();
 
     // Update histogram state selector
     histoStateSel.innerHTML = '';
@@ -687,9 +810,13 @@ async function loadPredictions() {
     }
     if (states.length > 0) histoStateSel.value = states[0];
     populateYearSelect(histoStateSel.value);
+    updateStateAvg();
     if (histoPanel.style.display === 'block') {
       renderHistogram(histoStateSel.value, histoYearSel.value);
       renderCountyTimeSeries(histoStateSel.value, currentCountyFips);
+    } else if (states.length > 0) {
+      // Show the predicted-vs-USDA comparison without a click.
+      openHistogram(states[0], null);
     }
   } catch (e) {
     statusEl.textContent = 'Error loading predictions: ' + e.message;
@@ -730,6 +857,7 @@ document.querySelectorAll('.histo-legend-item').forEach(el => {
 
 histoStateSel.addEventListener('change', () => {
   populateYearSelect(histoStateSel.value);
+  updateStateAvg();
   renderHistogram(histoStateSel.value, histoYearSel.value);
   renderCountyTimeSeries(histoStateSel.value, currentCountyFips);
 });
